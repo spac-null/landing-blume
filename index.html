@@ -583,6 +583,66 @@
             text-align: right;
         }
 
+        /* --- SECTION IMAGE --- */
+
+        .section-image {
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+        }
+
+        .section-image img {
+            width: 100%;
+            height: 65vh;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* --- PROJECT IMAGE --- */
+
+        .project-images {
+            margin-top: 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.75rem;
+        }
+
+        .project-images.single {
+            grid-template-columns: 1fr;
+        }
+
+        .project-images figure {
+            margin: 0;
+            line-height: 0;
+        }
+
+        .project-images img {
+            width: 100%;
+            display: block;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+        }
+
+        .project-images figcaption {
+            font-family: var(--font-mono);
+            font-size: 0.625rem;
+            color: var(--color-muted);
+            letter-spacing: 0.06em;
+            line-height: 1.4;
+            margin-top: 0.4rem;
+            padding-bottom: 0.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .project-images {
+                grid-template-columns: 1fr;
+            }
+
+            .section-image img {
+                height: 50vw;
+            }
+        }
+
         /* --- FOCUS --- */
 
         *:focus {
@@ -694,6 +754,11 @@
                 </p>
             </div>
         </section>
+
+        <!-- FULL-BLEED IMAGE -->
+        <div class="section-image">
+            <img src="images/las-park.jpg" alt="CinePortoBoff — the summer outdoor venue of L'Altro Spazio, Bologna, full of people on a golden evening." loading="lazy">
+        </div>
 
         <!-- POSITION -->
         <section class="position" aria-labelledby="position-heading">
@@ -876,6 +941,16 @@
                         <p>A social cooperative co-founded with Nunzia Vannuccini, built around hospitality, culture, employment, and accessibility as one practice rather than separate departments. Between 50 and 80% of staff come from backgrounds that elsewhere make them too complicated to hire. Braille menus. All staff trained in Italian Sign Language. Dinners in the dark, guided by blind staff. Multiple locations across Bologna over a decade. Listed in Lonely Planet (via Nazario Sauro). Restructured as a social cooperative in 2025.</p>
                         <p>We applied for a wheelchair ramp permit in a heritage zone. We waited eleven years. We installed it anyway. Accumulated fines. The ramp is a complete picture of what accessibility means in practice: something obviously necessary, technically straightforward, and structurally blocked by institutions that were never designed with disabled people in the room. We named a beer after it.</p>
                         <p>Since October 2024 I've been building the cooperative's administration platform -- bank transactions, payment cards, documents, government correspondence, and connected applications, pulled into one system via APIs and SQLite. Authorised staff can query it and move processes forward in plain language, through an AI interface built on MCP and model tooling. Because it touches sensitive organisational and financial data, access rights, data minimisation, and human checkpoints are part of the architecture, not bolted on after. It builds on hands-on experimentation with automation and AI tooling going back to 2019.</p>
+                        <div class="project-images">
+                            <figure>
+                                <img src="images/las-lis-sign.jpg" alt="A chalkboard sign reading 'Ordina da bere in L.I.S.' — order your drink in Italian Sign Language." loading="lazy">
+                                <figcaption>Order in Italian Sign Language — L'Altro Spazio, Bologna</figcaption>
+                            </figure>
+                            <figure>
+                                <img src="images/las-fresco.jpg" alt="A medieval vaulted ceiling with Renaissance frescoes, lit in purple, inside L'Altro Spazio." loading="lazy">
+                                <figcaption>Medieval vault, Via Nazario Sauro — built in the 15th century, bar since 2015</figcaption>
+                            </figure>
+                        </div>
                     </div>
                 </article>
 
