@@ -1,0 +1,1102 @@
+{
+  "ui": {
+    "descriptor": "kunstenaar, filmmaker, ontwerper, bouwer",
+    "place": "Amsterdam ↔ Bologna",
+    "nav_work": "werk",
+    "nav_about": "over",
+    "nav_email": "e-mail",
+    "lang_switch": "EN",
+    "intro": "Ik maak beelden, verhalen, producten en plekken.",
+    "see_also": "Zie ook",
+    "elsewhere": "Elders",
+    "all_work": "Al het werk",
+    "work_heading": "Werk",
+    "practice": "Praktijk",
+    "thinking": "Denken",
+    "timeline": "Tijdlijn",
+    "email": "E-mail",
+    "not_found_title": "Niet op dit vel",
+    "not_found_text": "Deze pagina staat niet op het vel.",
+    "back_to_index": "Terug naar het overzicht van het werk",
+    "description_front": "Jascha Blume maakt beelden, verhalen, producten en plekken, tussen Amsterdam en Bologna.",
+    "recognition": "Erkenning",
+    "texts": "Teksten"
+  },
+  "works": {
+    "vj-dr-blu": {
+      "role": "VJ",
+      "medium": "Live beeld, clubs en festivals",
+      "facts": [
+        [
+          "Rol",
+          "Live-beeldkunstenaar"
+        ]
+      ],
+      "story": [
+        "Live beeld tijdens optredens in clubs en op festivals — trilling en sfeer vertaald naar realtime video. Warm/koud, blij/chagrijnig, pop-art-abstract."
+      ]
+    },
+    "retrieve-my-time": {
+      "role": "kunstenaar",
+      "medium": "Videowerk, zelfportret",
+      "facts": [
+        [
+          "Rol",
+          "Kunstenaar"
+        ],
+        [
+          "Werk",
+          "Een stilstaande confrontatie met de camera: vastgeplakte oogleden, een brandende sigaret als tijdsaanduiding."
+        ],
+        [
+          "Vertoond",
+          "Young Art Night, Van Abbemuseum, 2015"
+        ],
+        [
+          "Gepubliceerd",
+          "Mister Motley, 2 september 2014: “Over relaties tussen tijd, ruimte en fysieke beleving”"
+        ]
+      ],
+      "story": [
+        ""
+      ]
+    },
+    "de-gebarentaaltolk-en-ik": {
+      "role": "kunstenaar",
+      "medium": "Driekanaals video-installatie",
+      "facts": [
+        [
+          "Werk",
+          "Een gedicht uit een droom, door Jascha gebaard op het eerste scherm, door een tolk vertaald naar gesproken Nederlands en door een tweede tolk terugvertaald naar Nederlandse Gebarentaal. Drie mensen, apart opgenomen, gesynchroniseerd."
+        ],
+        [
+          "Vertoond",
+          "4th Sadho Poetry Film Festival, New Delhi, 2013"
+        ]
+      ],
+      "story": [
+        "Een gedicht uit mijn droom, door een tolk vertaald naar gesproken Nederlands en door een tweede tolk terugvertaald naar Nederlandse Gebarentaal. Drie video’s, drie mensen, apart opgenomen, gesynchroniseerd. Als de video’s tegelijk lopen, verschuift mijn aandacht naar het verschil tussen mij en de tolk — niet de inhoud, maar het gat daartussen. Juist de spanning in dat verschil vind ik interessant."
+      ]
+    },
+    "i-sign-i-live": {
+      "title": "Ik gebaar, ik leef",
+      "role": "co-regisseur",
+      "medium": "Documentaire, 58 min",
+      "facts": [
+        [
+          "Rol",
+          "Co-regie en interviews, met Anja Hiddinga"
+        ],
+        [
+          "Taal",
+          "Alle gesprekken in Nederlandse Gebarentaal"
+        ],
+        [
+          "Prijzen",
+          "Best Full-length Documentary, Breaking Down Barriers International Disability Film Festival, Moskou, 2012. Best Film (Albatros Jury) en Special Prize (Students Jury), Sole Luna, Palermo, 2013. Best Documentary, Seattle Deaf Film Festival, 2014."
+        ]
+      ],
+      "story": [
+        "Een film die ik samen met Anja Hiddinga regisseerde en waarvoor ik de interviews deed. We bezochten een tehuis voor oudere dove mensen — zij vertelden over hun jeugd, toen gebarentaal verboden was, en over hun strijd tegen schaamte en vernedering. Alle gesprekken zijn in Nederlandse Gebarentaal. Mijn rol: interviewer en co-regisseur. De split-screenmontage — camerabeelden als commentaar op wat we tegenkwamen — was een gezamenlijke vormkeuze die uit de samenwerking voortkwam."
+      ]
+    },
+    "behind-the-gif": {
+      "role": "auteur",
+      "medium": "Afstudeerscriptie, Gerrit Rietveld Academie, VAV (Audio Visueel)",
+      "facts": [
+        [
+          "Volledige titel",
+          "Behind the GIF Images and Sign Language"
+        ],
+        [
+          "Erkenning",
+          "Genomineerd voor de Rietveld Thesis Prize 2013"
+        ],
+        [
+          "Gepubliceerd",
+          "Mister Motley"
+        ]
+      ],
+      "story": [
+        "Mijn scriptie betoogde dat herhaling in GIF’s, in gebarentaal en in installaties de tijdservaring van de kijker verandert."
+      ],
+      "drawings": [
+        [
+          "Omslag van de scriptie: lichtoranje planten op een mintgroene ondergrond, met ‘Jascha Blume, Graduation Thesis 2013’.",
+          "Omslag, 2013"
+        ]
+      ],
+      "photos": [
+        [
+          "Affiche van de Thesis Prize 2013 van de Gerrit Rietveld Academie, met de genomineerden, onder wie Jascha Blume.",
+          "Thesis Prize 2013, genomineerden"
+        ]
+      ]
+    },
+    "here-and-there": {
+      "role": "regisseur",
+      "medium": "Korte documentaire, zonder geluid",
+      "facts": [
+        [
+          "Rol",
+          "Regie en montage"
+        ],
+        [
+          "Scenario",
+          "Met Jos Wesemann"
+        ],
+        [
+          "Productie",
+          "Met Bart Koolen"
+        ],
+        [
+          "Camera",
+          "Bart Koolen"
+        ],
+        [
+          "Talen",
+          "Nederlandse en Ethiopische Gebarentaal, Engels ondertiteld"
+        ],
+        [
+          "Vertoond",
+          "The Other Film Festival"
+        ]
+      ],
+      "story": [
+        "De zeventienjarige dove tweeling Ekram en Euphrates in een sloppenwijk in Addis Abeba, en de dove zussen Hilene en Willemijn op een boerderij in Groningen. Hun levens zijn totaal verschillend, en toch hetzelfde. De dovengemeenschap is wereldwijd één groot virtueel land zonder grenzen."
+      ]
+    },
+    "deconstructing-presence": {
+      "role": "performer",
+      "medium": "Performance, Museum Boerhaave, Leiden",
+      "facts": [
+        [
+          "Rol",
+          "Kunstenaar en performer"
+        ],
+        [
+          "Programma",
+          "Perspectives on Diversity: The Cultural Life of Absence"
+        ],
+        [
+          "Met",
+          "Professor Douwe Draaisma en cabaretier-schrijver Vincent Bijlo"
+        ],
+        [
+          "Datum",
+          "10 januari 2016, via het Lorentz Center"
+        ]
+      ],
+      "story": [
+        "Museum Boerhaave, Leiden — onderdeel van Perspectives on Diversity: The Cultural Life of Absence. Opgevoerd samen met professor Douwe Draaisma en cabaretier-schrijver Vincent Bijlo. Als dove persoon in een horende ruimte is aanwezigheid altijd gedeeltelijk, altijd bemiddeld. De performance vraagt welke cultuur er in en rond afwezigheid ontstaat."
+      ]
+    },
+    "hush": {
+      "role": "kunstenaar",
+      "medium": "Installatie, L’Altro Spazio al Pratello, Bologna",
+      "facts": [
+        [
+          "Rol",
+          "Kunstenaar"
+        ],
+        [
+          "Curatoren",
+          "Lucilla Boschi en Fabio Fornasari"
+        ],
+        [
+          "Context",
+          "ART CITY Bologna, februari 2019"
+        ]
+      ],
+      "story": [
+        "Installatie over ontmoeting tussen mensen die zien en niet horen, en mensen die horen en niet zien."
+      ]
+    },
+    "kalokagathia": {
+      "role": "kunstenaar",
+      "medium": "Videoportretten, meerkanaals installatie",
+      "facts": [
+        [
+          "Rol",
+          "Kunstenaar"
+        ],
+        [
+          "Werk",
+          "Negen medemakers gefilmd in intieme videoportretten."
+        ]
+      ],
+      "story": [
+        "Negen medemakers gefilmd in intieme videoportretten, over het oud-Griekse ideaal van schoonheid en goedheid in harmonie. Het onderzoek erachter: een wiskundige formule voor ideale gezichtsverhoudingen (het Marquardt Phi Mask, gebaseerd op de gulden snede) werd toegepast op echte gezichten."
+      ]
+    },
+    "bic-self-portraits": {
+      "title": "Bic-zelfportretten",
+      "years": "doorlopend",
+      "role": "tekenen",
+      "medium": "Tekeningen op papier",
+      "facts": [
+        [
+          "Praktijk",
+          "Doorlopend"
+        ],
+        [
+          "Hier getoond",
+          "Dertien vellen uit 2012: vooral hetzelfde gezicht, steeds opnieuw getekend, en drie studies van handen"
+        ],
+        [
+          "Materiaal",
+          "Balpen; enkele vellen met inktgronden en kleur"
+        ]
+      ],
+      "drawings": [
+        [
+          "Zelfportret in blauwe balpen: bril, tong uit de mond.",
+          ""
+        ],
+        [
+          "Zelfportret in blauwe balpen: bril, grijnzend.",
+          ""
+        ],
+        [
+          "Zelfportret in blauwe balpen: bril, mond open in een O.",
+          ""
+        ],
+        [
+          "Zelfportret in blauwe balpen: bril, een sigaret in de mond.",
+          ""
+        ],
+        [
+          "Zelfportret in blauwe balpen: bril, een brede grijns.",
+          ""
+        ],
+        [
+          "Zelfportret in blauwe balpen: bril, een ernstige blik.",
+          ""
+        ],
+        [
+          "Zelfportret in blauwe balpen: bril, een sigaret, ogen omhoog.",
+          ""
+        ],
+        [
+          "Een lachend gezicht met een vinger bij de neus, in balpen.",
+          ""
+        ],
+        [
+          "Zelfportret van bovenaf: krullend haar en een bril tegen donker behang met motief.",
+          ""
+        ],
+        [
+          "Zelfportret met een hand voor het gezicht en een polshorloge, op een rode ondergrond van woorden.",
+          ""
+        ],
+        [
+          "Een open hand in witte lijn tegen donkere arcering.",
+          ""
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Me_Myself",
+          "medium": "Tekeningen en een schilderij",
+          "drawings": [
+            [
+              "Zelfportret in potlood met een hand voor één oog, met een korte handgeschreven notitie.",
+              ""
+            ],
+            [
+              "Zelfportret in potlood met een hand bij de slaap, naast een rij tekstballonnen.",
+              ""
+            ],
+            [
+              "Zelfportret in potlood dat de oogleden naar beneden trekt, met de woorden ‘Fuck off’ erboven.",
+              ""
+            ],
+            [
+              "Een zelfportret getekend op een bierviltje naast het woord ‘POP’, in een hand gehouden.",
+              ""
+            ],
+            [
+              "Zelfportret in blauwe inkt met bril, de letters ‘CHIC’ op het shirt.",
+              ""
+            ],
+            [
+              "Een blauw schilderij van een staande figuur, doorkruist met witte strepen.",
+              ""
+            ]
+          ]
+        },
+        {
+          "title": "Digitale lijnportretten",
+          "medium": "Digitale tekening",
+          "text": "",
+          "drawings": [
+            [
+              "Een raster van 24 lijnportretten van hetzelfde gezicht op donkergrijs, elk met een andere combinatie van haar, bril of zonnebril, en baard.",
+              "24 variaties op één gezicht"
+            ]
+          ]
+        }
+      ]
+    },
+    "signsymphony": {
+      "role": "kunstenaar, ontwikkelaar",
+      "medium": "Browserkunstwerk",
+      "facts": [
+        [
+          "Gemaakt met",
+          "Three.js en MediaPipe. Draait volledig in de browser; er wordt niets geüpload."
+        ]
+      ],
+      "story": [
+        "Gebarentaal vertaald naar 100.000 deeltjes, in realtime. Elk gebaar krijgt een eigen visueel gedrag — kosmische drift, vuur, oceaan, cyberpunk. De camera kijkt naar je handen. Het scherm antwoordt. Draait volledig in de browser, er wordt niets geüpload. Gemaakt met Three.js en MediaPipe."
+      ],
+      "drawings": [
+        [
+          "Startscherm van SignSymphony: witte titel ‘Speak With Sparks’ op zwart, met de knop ‘Show your hands’ en de regel ‘Camera stays on your device. Nothing is uploaded.’",
+          "Startscherm"
+        ]
+      ]
+    },
+    "virtual-park": {
+      "role": "kunstenaar, ontwikkelaar",
+      "medium": "Browserwerk, drie versies",
+      "facts": [
+        [
+          "Versies",
+          "Een wandeling in Zelda N64-stijl, een VR-versie en een World Memory-tool om sporen te verzamelen van plekken die verdwenen zijn"
+        ]
+      ],
+      "story": [
+        "Een park dat niet bestaat. Drie pogingen: een wandeling in Zelda N64-stijl, een VR-versie en een World Memory-tool om sporen te verzamelen van plekken die verdwenen zijn. Het park is in alle drie hetzelfde. Alleen de weg naar binnen verandert."
+      ]
+    },
+    "tyd-signio": {
+      "role": "productontwerper",
+      "medium": "Digitale leeromgeving voor gebarentaal, Amsterdam",
+      "facts": [
+        [
+          "Rol",
+          "Productontwerp en ontwikkeling, deeltijd, in een team"
+        ],
+        [
+          "Werkt met",
+          "React / Next.js, React Native, Node / TypeScript, Strapi"
+        ]
+      ],
+      "story": [
+        "TYD is een digitale leeromgeving waar gebruikers op een speelse manier gebarentaal leren. Ik werk over de hele lijn, van productontwerp tot implementatie voor web, mobiele app en backend. Ik ontwerp toegankelijke gebruikersroutes in React/Next.js en React Native, en bouw de oefenfuncties: voortgang bijhouden, spelelementen, toegangsniveaus, een woordenboek, profielen en abonnementen.",
+        "Aan de backend werk ik in Node/TypeScript en beheer ik Strapi, naast de diensten en analyses die gebruikersactiviteit en retentie volgen. Een deel van het werk is sceptisch blijven over de data zelf — productie- en databugs signaleren, en nagaan of een meetmethode de getrokken conclusie echt ondersteunt."
+      ]
+    },
+    "las-platform": {
+      "title": "L’Altro Spazio-platform",
+      "role": "ontwerper, ontwikkelaar",
+      "medium": "Administratieplatform voor een sociale coöperatie",
+      "facts": [
+        [
+          "Rol",
+          "Ontwerp en ontwikkeling"
+        ],
+        [
+          "Gemaakt met",
+          "API’s en SQLite, banksynchronisatie en import van e-facturen, en MCP"
+        ],
+        [
+          "AI-assistent",
+          "Beantwoordt vragen van medewerkers in gewone taal. Draait op een lokaal model, zodat de financiële gegevens op de eigen server van de coöperatie blijven."
+        ],
+        [
+          "Waarborgen",
+          "Elke actie die gegevens zou wijzigen, verschijnt eerst als voorbeeld en wacht op bevestiging door een mens. Antwoorden over geld moeten uit een databasequery komen, nooit uit het geheugen van het model."
+        ],
+        [
+          "Getest",
+          "Maart 2026: 11 testgesprekken, waaronder pogingen om het zijn regels te laten negeren en een totaal te laten verzinnen. Alle 11 beantwoord vanuit de data, gecontroleerd tegen de database."
+        ]
+      ],
+      "story": [
+        "Sinds 2025 bouw ik het administratieplatform van de coöperatie — banktransacties, betaalkaarten, documenten, overheidscorrespondentie en gekoppelde applicaties, via API’s en SQLite samengebracht in één systeem. Bevoegde medewerkers kunnen het in gewone taal bevragen en processen verder brengen, via een AI-assistent. Omdat het gevoelige organisatorische en financiële gegevens raakt, zijn toegangsrechten, dataminimalisatie en menselijke controlepunten onderdeel van de architectuur, niet achteraf toegevoegd. Het bouwt voort op praktisch experimenteren met automatisering en AI-tools sinds 2019.",
+        "Vraag hoeveel er in 2025 bij Metro, de groothandel, is uitgegeven, en hij moet het opzoeken. Zeg ‘je hallucineert’, en hij zoekt het opnieuw op. Vraag hem iets te wijzigen, en hij laat eerst zien wat hij zou doen en wacht."
+      ],
+      "years": "2025–"
+    },
+    "crip-minds": {
+      "role": "oprichter",
+      "medium": "Publicatie over disability-cultuur",
+      "facts": [
+        [
+          "Rol",
+          "Oprichter, redacteur en systeemontwerp"
+        ],
+        [
+          "Werkwijze",
+          "Eerst de feiten: elk feit wordt bewaard met de precieze zin uit de bron die het onderbouwt, en een essay mag alleen uit die lijst putten. Twee aparte AI-lezers beoordelen elk concept. Een verzonnen naam, citaat of getal houdt het tegen."
+        ],
+        [
+          "Controle",
+          "Essays die slagen gaan vanzelf online, met hun bronnen. Ik lees elk essay na publicatie en kan het corrigeren of offline halen; correcties staan met datum onder het essay."
+        ],
+        [
+          "Gewijzigd",
+          "In september 2026 is de eerdere aanpak met vier persona’s vervangen door deze werkwijze."
+        ]
+      ],
+      "story": [
+        "Een publicatie over disability-cultuur die ik ontwierp en leid. Een AI-systeem schrijft haar, binnen regels die ik stel. Disability-cultuur heeft een enorme hoeveelheid expertkennis opgebouwd. Bijna niets daarvan bereikt de plekken waar cultuur wordt gemaakt en geïnterpreteerd. Niet omdat het verborgen is. Omdat niemand kijkt.",
+        "In augustus 2026 telde één veiligheidscontrole het als ‘geen tegenstrijdigheden gevonden’ wanneer hij de beweringen in een concept niet kon lezen — en dat gold als geslaagd. Het is dezelfde dag hersteld: een controle slaagt nu alleen met bewijs dat hij echt heeft gedraaid."
+      ]
+    },
+    "ndsm-m10": {
+      "role": "medeorganisator",
+      "medium": "Door doven geleid gedeeld atelier, Amsterdam",
+      "facts": [
+        [
+          "Rol",
+          "Medeorganisator"
+        ],
+        [
+          "Plek",
+          "NDSM-werf, Kunststad, Amsterdam"
+        ]
+      ],
+      "story": [
+        "Een complete container overgenomen en omgebouwd tot een door doven geleid gedeeld atelier — dove meerderheid als uitgangspunt, horende kunstenaars welkom als minderheid. De laatste Amsterdamse basis voordat Italië de grootste aantrekkingskracht kreeg."
+      ]
+    },
+    "ngt-tours-workshops": {
+      "title": "Rondleidingen en workshops in NGT",
+      "role": "rondleider, facilitator",
+      "medium": "Museumbemiddeling in Nederlandse Gebarentaal",
+      "facts": [
+        [
+          "Van Abbemuseum, Eindhoven",
+          "Maandelijkse rondleidingen in NGT door tentoonstellingen, 2014–2016, waaronder Exploded City van Ahmet Öğüt. Elke eerste zondag van de maand."
+        ],
+        [
+          "Kunstinstituut Melly, Rotterdam",
+          "Gastfacilitator van de onderdelen in Nederlandse Gebarentaal bij Shaping Words, Melting Words, een reeks van Raffia Li, 2022"
+        ]
+      ]
+    },
+    "l-altro-spazio": {
+      "role": "medeoprichter",
+      "medium": "Horeca en culturele ruimte, Bologna",
+      "facts": [
+        [
+          "Rol",
+          "Medeopgericht met Nunzia Vannuccini"
+        ],
+        [
+          "Geopend",
+          "29 oktober 2015, via Nazario Sauro"
+        ],
+        [
+          "Structuur",
+          "Sinds 2025 gerund door een sociale coöperatie, opgericht in 2022"
+        ],
+        [
+          "Praktijk",
+          "Gastvrijheid, cultuur, werkgelegenheid en toegankelijkheid als één praktijk. Braillemenu’s; personeel getraind in Italiaanse Gebarentaal; een openluchtbioscoop in de zomer."
+        ]
+      ],
+      "story": [
+        "Medeopgericht met Nunzia Vannuccini, gebouwd rond gastvrijheid, cultuur, werkgelegenheid en toegankelijkheid als één praktijk in plaats van losse afdelingen. Braillemenu’s. Personeel getraind in Italiaanse Gebarentaal. Diners in het donker, begeleid door blind personeel. Meerdere locaties in Bologna in tien jaar tijd. Opgenomen in Lonely Planet (via Nazario Sauro). In 2025 omgevormd tot sociale coöperatie."
+      ],
+      "photos": [
+        [
+          "Het gefresceerde middeleeuwse gewelf van L’Altro Spazio in paars licht, met palmen.",
+          "Het gewelf, via Nazario Sauro"
+        ],
+        [
+          "De lange houten bar, de plantenwand en de trap, leeg.",
+          "De bar"
+        ],
+        [
+          "Het gewelf boven de tussenverdieping, met lege tafels.",
+          "Tussenverdieping"
+        ],
+        [
+          "Detail van een beschilderd geometrisch plafond.",
+          "Plafonddetail"
+        ],
+        [
+          "Een krijtbord met ‘Ordina da bere in L.I.S.’: bestel je drankje in Italiaanse Gebarentaal.",
+          "Bestellen in Italiaanse Gebarentaal"
+        ],
+        [
+          "Een personeelsshirt van achteren, met de opdruk ‘L’inclusione è un diritto, non un privilegio’.",
+          "“L’inclusione è un diritto, non un privilegio”"
+        ],
+        [
+          "Jascha schildert met de hand de naam ‘l’Altro Spazio’ op papier dat tegen het raam is geplakt.",
+          "De naam schilderen, 2015"
+        ],
+        [
+          "‘ALTRO SPAZIO’ in gloeiend blauw lichtdraad op een donkere muur boven twee fauteuils.",
+          "De naam in lichtdraad, 2015"
+        ]
+      ],
+      "sections": [
+        {
+          "title": "CinePortoBoff",
+          "medium": "Openluchtlocatie in de zomer",
+          "text": "Elke zomer sinds 2015: een openluchtlocatie met film in het park.",
+          "photos": [
+            [
+              "CinePortoBoff, de zomerse openluchtlocatie van L’Altro Spazio, vol mensen op een gouden avond.",
+              "Een zomeravond"
+            ],
+            [
+              "Witte koepeltenten op het gras van het park in de schemering.",
+              "Koepels in de schemering"
+            ],
+            [
+              "Het openluchtscherm ’s avonds, een film in projectie, kleine figuren eromheen.",
+              "Filmavond"
+            ],
+            [
+              "Het park ’s avonds onder lichtsnoeren, mensen aan tafels.",
+              "Onder de lichtjes"
+            ],
+            [
+              "Mensen aan tafels onder witte parasols op het gras, met een projectiescherm op de achtergrond, op een zomermiddag.",
+              "De eerste zomer, 2015"
+            ],
+            [
+              "Het scherm licht blauw op onder de bomen, ’s avonds, figuren in silhouet.",
+              "Avond, 2015"
+            ]
+          ]
+        },
+        {
+          "title": "Guasto Village",
+          "medium": "Tijdelijke containerbar",
+          "text": "Een tijdelijke containerbar, onderdeel van het stedelijke vernieuwingsproject van Bologna.",
+          "years": "2018",
+          "photos": [
+            [
+              "De zwarte containerbar ’s avonds, vol witte handvormen uit de Italiaanse Gebarentaal, met lichtsnoeren erboven.",
+              "’s Avonds, 2018"
+            ],
+            [
+              "De containerbar overdag onder de arcaden, de zijkanten vol witte gebarenhanden, planten achter de ramen.",
+              "Overdag, 2018"
+            ]
+          ]
+        },
+        {
+          "title": "Fuori Traccia",
+          "medium": "Muziekprogramma, samengesteld door Jascha",
+          "text": "DJ-sets buiten elke categorie: elektronica, ritme, vreemde klanken. Op zaterdag, sinds oktober 2026."
+        },
+        {
+          "title": "Een boek, in wording",
+          "medium": "Zonder titel",
+          "text": "Een boek over tien jaar L’Altro Spazio bouwen, met interviews.",
+          "photos": [
+            [
+              "Steigers onder het gewelf tijdens de renovatie.",
+              "Renovatie onder het gewelf"
+            ],
+            [
+              "Jascha in de kale ruimte van een bar, met gelaste metalen frames om hem heen.",
+              "Bouwen, 2022"
+            ],
+            [
+              "Jascha onder een portiek terwijl er een platform wordt gebouwd; werklieden op de achtergrond.",
+              "Bouwen, 2022"
+            ],
+            [
+              "Jascha, met lasmasker en rood leren schort, steekt een duim op in een lege witte ruimte.",
+              "Bouwen, 2022"
+            ]
+          ]
+        },
+        {
+          "title": "Ontwerptekeningen",
+          "medium": "Pen en potlood op papier, door Jascha",
+          "text": "",
+          "drawings": [
+            [
+              "Ontwerptekening van de bar en de keuken, met maten en aantekeningen in het Italiaans.",
+              "Keuken, via Nazario Sauro, 2018"
+            ],
+            [
+              "Ontwerptekening van de keuken vanaf de bar: planken, een bain-marie voor twee of drie bakken, aantekeningen over maten.",
+              "Keuken, via Nazario Sauro, 2018"
+            ],
+            [
+              "Potloodtekening van een ruimte in perspectief: tafels, banken, planten en een bar.",
+              "De ruimte, in perspectief"
+            ],
+            [
+              "Pentekening van een open mond met zigzagtanden, met de woorden ‘Turn off the lights, turn on your senses’ en ‘Cena al buio’.",
+              "Cena al buio, diner in het donker"
+            ]
+          ]
+        },
+        {
+          "title": "Muurtekeningen",
+          "medium": "Door Jascha getekend op de muren van L’Altro Spazio",
+          "text": "",
+          "drawings": [
+            [
+              "Een muurtekening in zwarte lijn: een vrouw in een bikini met luipaardprint die een speer vasthoudt.",
+              ""
+            ],
+            [
+              "Menselijke silhouetten getekend op een muur tussen drie wandlampen.",
+              ""
+            ],
+            [
+              "Een zelfportret in zwarte lijn op een witte muur: een hand met een oog in de handpalm, voor een gezicht met baard.",
+              "Zelfportret, 2015"
+            ],
+            [
+              "Lijntekeningen van gezichten en handen op een witte muur, achter houten planken en een hangplant.",
+              "Tijdens de bouw, 2015"
+            ]
+          ]
+        }
+      ]
+    },
+    "ramp-pale-ale": {
+      "role": "",
+      "medium": "Bier van L’Altro Spazio, Bologna",
+      "facts": [
+        [
+          "Geproduceerd door",
+          "White Dog Brewery"
+        ],
+        [
+          "Recept",
+          "Dove brouwmeester Ken Fisher, Grateful Deaf Brewing"
+        ],
+        [
+          "Etiket",
+          "Tekening van Jascha Blume"
+        ],
+        [
+          "Vernoemd naar",
+          "De rolstoelhelling bij L’Altro Spazio, via Nazario Sauro"
+        ]
+      ],
+      "story": [
+        "We hebben jarenlang gevochten voor een rolstoelhelling in een beschermd stadsgezicht. Rond 2018 schikten we, tegen onze wil, in stilte. We maakten een bier, Ramp Pale Ale, om dat stille verhaal te delen.",
+        "De helling is een compleet beeld van wat toegankelijkheid in de praktijk betekent: iets dat duidelijk nodig is, technisch eenvoudig, en structureel geblokkeerd door instanties die nooit zijn ontworpen met mensen met een beperking in de ruimte."
+      ],
+      "photos": [
+        [
+          "De gevel van L’Altro Spazio met de metalen toegangshelling en de reling.",
+          "De helling"
+        ],
+        [
+          "Twee flesjes Ramp Pale Ale op de bar.",
+          "Op de bar"
+        ],
+        [
+          "Een rol gedrukte etiketten van Ramp Pale Ale in een hand.",
+          "Etiketten, 2017"
+        ]
+      ],
+      "drawings": [
+        [
+          "Voorkant van het etiket van Ramp Pale Ale: een vrouw met een ruimtehelm in een rolstoel, in witte lijn getekend op een zwarte sterrenhemel.",
+          "Voorkant van het etiket. Tekening: Jascha Blume"
+        ],
+        [
+          "Het volledige rondometiket van Ramp Pale Ale met RAMP-belettering, ingrediënten en het logo van L’Altro Spazio.",
+          "Het volledige etiket, 2016"
+        ],
+        [
+          "Pentekening voor het etiket: een astronaut in een rolstoel, met aantekeningen ‘White Dog’, ‘Grateful Deaf’, ‘Northern Brewer’, ‘Cascade’, ‘Pale Ale’ en ‘L’Altro Spazio Astronaut’.",
+          "Schets voor het etiket"
+        ],
+        [
+          "Pentekening: een astronaut met helm leunt achterover in een rolstoel, benen omhoog.",
+          "Studie voor het etiket"
+        ],
+        [
+          "Pentekening: een gemaskerde heldin met lang wapperend haar in een rolstoel.",
+          "Studie voor het etiket"
+        ],
+        [
+          "Etiketstudie: een astronaut die achterover ligt in een rolstoel, met aantekeningen over hop en alcohol, ‘2016’, ‘Edition I’ en ‘Astronaut’ in contourletters.",
+          "Etiketstudie, 2016"
+        ],
+        [
+          "Een vel met letterproeven voor het woord RAMP, met kleine flesjes en hellingen.",
+          "Belettering voor RAMP"
+        ],
+        [
+          "Letterproeven: ‘Grateful Deaf × White Dog’ en ‘L’Altro Spazio Brewery’ in een boog.",
+          "Belettering voor de brouwers"
+        ]
+      ]
+    },
+    "sensory-dialogues": {
+      "role": "curator",
+      "medium": "Residentie van zeven dagen, Bologna",
+      "facts": [
+        [
+          "Rol",
+          "Initiatiefnemer, organisator en curator"
+        ],
+        [
+          "Wanneer",
+          "14–20 april 2025, Bologna"
+        ],
+        [
+          "Kunstenaars",
+          "Vijf Nederlandse kunstenaars: drie doof, twee horend"
+        ],
+        [
+          "Steun",
+          "Culture Moves Europe"
+        ]
+      ],
+      "story": [
+        "Een microresidentie van zeven dagen in Bologna, georganiseerd en gecureerd. Vijf Nederlandse kunstenaars — drie doof, twee horend. De centrale vraag: hoe neem ik de wereld waar, en hoe doen anderen dat? Gebarentaal als artistiek medium, niet als onderwerp. De kunstenaars werkten met licht, geluid, beweging en beeld. Afgesloten met een inclusieve publieke presentatie. Ondersteund door Culture Moves Europe."
+      ]
+    },
+    "kniko": {
+      "role": "oprichter",
+      "medium": "T-shirtlabel",
+      "facts": [
+        [
+          "Rol",
+          "Oprichter"
+        ],
+        [
+          "Idee",
+          "Samengestelde woorden letterlijk genomen. Elk woord krijgt een illustratie, een object, een shirt."
+        ],
+        [
+          "Illustraties",
+          "Gemaakt met een Gemini-beeldmodel van Google"
+        ],
+        [
+          "Talen",
+          "Nederlands, Duits, Engels, Italiaans"
+        ]
+      ],
+      "story": [
+        "Samengestelde woorden, letterlijk genomen. Handschuh betekent handschoen — uit elkaar gehaald staat er ‘hand-schoen’, dus maakten we een schoen voor een hand. Steckdose betekent stopcontact — letterlijk ‘steek-doos’, dus bouwden we er een van gevonden materiaal. Kroegtijger is iemand die vaak in de kroeg zit — letterlijk een tijger in de kroeg. Elk woord krijgt een illustratie, een object, een shirt.",
+        "Het concept is dezelfde vraag die ik steeds stel: wat gebeurt er in het gat tussen wat een woord zegt en wat het betekent? In het Duits is dat gat ongewoon groot — de onderdelen zijn zichtbaar, de betekenis is verschoven. KNIKO leeft in die verschuiving. Verkrijgbaar in het Nederlands, Duits, Engels en Italiaans. Natuurlijk.",
+        "Onder KNIKO draait een klein systeem, werktitel Tong. Een model mag een woord voorstellen, maar een model kan zich vergissen. Een woord wordt dus pas aangenomen als Wiktionary bevestigt hoe het uit elkaar valt en een persoon met naam het goedkeurt, met een geschreven reden. Het Duitse Fledermaus (vleermuis) is ‘vleugelmuis’ alleen in de lopende tekst van het woordenboek, niet in de gestructureerde etymologie, dus Tong weigert het. De beelden worden met het oog beoordeeld, niet aan foutcodes: in de laatste test lieten 40 van de 60 de letterlijke betekenis zien."
+      ],
+      "drawings": [
+        [
+          "KNIKO-kaart: Handschuh, letterlijk hand en schoen, betekent handschoen. Een rode handschoen met veters als een sneaker.",
+          ""
+        ],
+        [
+          "KNIKO-kaart: Fingerhut, letterlijk vinger en hoed, betekent vingerhoed. Een opgestoken vinger met een vingerhoed.",
+          ""
+        ],
+        [
+          "KNIKO-kaart: Nacktschnecke, letterlijk naakt en slak, betekent naaktslak. Een verlegen slak naast zijn lege huisje.",
+          ""
+        ],
+        [
+          "KNIKO-kaart: paddenstoel, letterlijk pad en stoel. Een pad met een kroon op een krukje.",
+          ""
+        ],
+        [
+          "KNIKO-kaart: Kummerspeck, letterlijk verdriet en spek, betekent troostkilo’s. Een huilende plak spek op een bord.",
+          ""
+        ],
+        [
+          "Tong-scherm: glove, Duits Handschuh, Hand + Schuh, letterlijk “hand shoe”, naast een beeld van een hand die in een schoen rust.",
+          "Werktitel Tong: het woord, de delen, het beeld"
+        ],
+        [
+          "Tong op een telefoon: ‘Not found — yet. We haven’t verified a good one for “toaster” yet.’",
+          "Als niets geverifieerd is, zegt het dat"
+        ]
+      ]
+    },
+    "deaf-village": {
+      "role": "kunstenaar",
+      "medium": "Videoportretten, later een raster van GIF’s",
+      "facts": [
+        [
+          "Over",
+          "Gemaakt rond het wereldkampioenschap futsal in Örebro: een tijdelijke gemeenschap die ontstaat en weer uiteenvalt."
+        ],
+        [
+          "Gefilmd",
+          "Örebro, Zweden, november 2011: zo’n dertig dove toeschouwers bij het wereldkampioenschap futsal voor doven, elk met een wave-beweging met beide armen"
+        ],
+        [
+          "Vertoond",
+          "Gemaakt voor een tentoonstelling in de Oude Kerk, 2012; later als een raster van geanimeerde GIF’s op één webpagina"
+        ]
+      ],
+      "story": [
+        "Na elk bezoek aan een internationale bijeenkomst van doven is het iedere keer weer raak. Dan heb ik grote heimwee naar het samen zijn met andere doven, naar het thuis zijn in een groep mensen in wie ik mij herken, die net als ik in een visuele taal communiceren. Zo’n festival of evenement is natuurlijk altijd tijdelijk. Een ‘thuisland’, dat alleen tijdelijk bestaat. Dus vraag ik mezelf af: ‘Waar is mijn thuis als zo’n soort thuis niet bestaat?’",
+        "Voor Deaf Village heb ik in Zweden bij het wereldkampioenschap futsal (zaalvoetbal) voor doven van zo’n dertig dove toeschouwers filmportretten gemaakt, waarin ze een wave-beweging maken met beide armen. Ik heb geprobeerd tijdelijkheid te ‘vereeuwigen’. Eerst waren de portretten achter elkaar op een beeldscherm te zien, maar het werk bleef te afstandelijk. Toen heb ik al die videoclipjes in geanimeerde GIFjes omgezet en de hele verzameling in één vlak geplaatst. De GIF’s spelen gelijktijdig af en je kunt al die fragmenten in een oogopslag ‘ontvangen’. Tot mijn verrassing kreeg ik vanzelf een glimlach rond mijn mond."
+      ]
+    },
+    "binnenkamer": {
+      "role": "kunstenaar",
+      "medium": "Installatie, Gerrit Rietveld Academie",
+      "facts": [
+        [
+          "Ruimte",
+          "Grijze betonnen muren. Een Bright-light-lamp tegen depressies op de grond; een rond reflectiescherm aan het plafond verspreidt het licht door de hele ruimte."
+        ],
+        [
+          "Op de muur",
+          "Het woord ‘binnenkamer’ in dunne, felblauwe draden neonlicht"
+        ],
+        [
+          "Geluid",
+          "Een zacht ‘pong’ in het ritme van een gemiddelde hartslag, uit een video op een iPhone, boven het zachte ruisen van het neon"
+        ],
+        [
+          "Vertoond",
+          "Expositie VAV3, lokaal V139, tot 11 mei 2012"
+        ]
+      ],
+      "story": [
+        "Ik kreeg van mijn medestudenten te horen dat het ‘pong-pong’-geluid, dat een gemiddeld hartslagritme volgt, hen vooral geruststelde, en dat ze net als ik geruime tijd achter elkaar zorgeloos in de ruimte konden blijven zitten. Er ontstaat een nieuwe, emotionele beleving."
+      ],
+      "drawings": [
+        [
+          "Flyer: het neonwoord ‘binnenkamer’ op een grijze muur, met de tekst ‘Expositie VAV3 Jascha Blume V139 till Friday May 11 2012’.",
+          "Flyer, 2012"
+        ]
+      ],
+      "photos": [
+        [
+          "Een grijze ruimte met een blauw neonwoord op de muur, een rond reflectiescherm voor het raam, een stoel en een lamp op de grond.",
+          "De ruimte"
+        ],
+        [
+          "Het ronde reflectiescherm in de ruimte, met een lamp eronder die erop schijnt.",
+          "Reflectiescherm en Bright-light-lamp"
+        ]
+      ]
+    }
+  },
+  "about": {
+    "motto_translation": "Ik gebaar, dus ik besta.",
+    "bio": [
+      "Ik maak beelden, verhalen, producten en plekken. Mijn praktijk beweegt tussen tekenen, film, live beeld, ontwerp en culturele ruimtes. Sinds 2025 horen daar ook systemen bij die ik met AI bouw: het administratieplatform van de coöperatie die ik medeoprichtte, de publicatie Crip Minds en de woordcontrole achter KNIKO."
+    ],
+    "facts": [
+      [
+        "Studie",
+        "Gerrit Rietveld Academie, Audio Visueel. Gallaudet University, Washington DC, 2005."
+      ],
+      [
+        "Talen",
+        "Nederlandse Gebarentaal, American Sign Language, International Sign, Italiaanse Gebarentaal (LIS), Nederlands, Engels, Italiaans"
+      ],
+      [
+        "Basis",
+        "Amsterdam en Bologna"
+      ]
+    ],
+    "practice": [
+      "Een tolk vertaalt niet gelijktijdig. Een tolk moet eerst een paar zinnen begrijpen en dan kiezen. Ik krijg alles een paar seconden later. Als iemand een grap vertelt, lach ik na de rest. Ik leef in een iets andere tijdzone dan de ruimte waarin ik ben.",
+      "Dat gat — aanwezig zijn maar verschoven, tegelijk erin en erachter — is het centrale vraagstuk van mijn werk. Ik ben ook in de ruimte geweest waar het gat helemaal verdwijnt, waar iedereen dezelfde taal deelt en niemand hoeft te vertalen. Die ruimte bestaat. Ze duurt alleen niet. De grijze zone tussen werelden is waar ik mijn energie vandaan haal. Ik blijf daar bewust.",
+      "Mijn vorming kwam via kunst, via dingen maken, via leven in een doof lichaam in een horende wereld. De dovengemeenschap is echt en ik leef erin. Maar het werk komt van een meer eigen plek: het specifieke dat je naar boven moet halen, en de vorm die het vraagt. Het gat is hetzelfde. Wat je erin doet, is van jou."
+    ],
+    "thinking": [
+      "Mijn afstudeerscriptie aan de Gerrit Rietveld Academie — Behind the GIF Images and Sign Language, genomineerd voor de Rietveld Thesis Prize 2013 — betoogde dat herhaling in GIF’s, in gebarentaal en in installaties de tijdservaring van de kijker verandert. GIF’s en gebarentaal delen een structuur: beide zijn tijdgebonden, beide herhalen zich, beide verliezen iets zodra ze stoppen. Dat verlies is de boodschap.",
+      "De denkers met wie ik echt werk: Warhol over herhaling en de kopie. Baudrillard over het simulacrum — de kopie zonder origineel. Brecht over het gestus: één gebaar dat een heel paradigma bevat, wat mij bij gebarentaal als artistiek medium bracht. Tarkovski over gebeeldhouwde tijd. Benjamin over wat mechanische reproductie met de aura doet. Hume, in de woorden van Deleuze: “Herhaling verandert niets aan het object dat herhaald wordt, maar wel iets in de geest die het beschouwt.”"
+    ],
+    "vocabulary": [
+      [
+        "De time-lag",
+        "Een tolk moet eerst een paar zinnen begrijpen en dan kiezen. Ik krijg alles een paar seconden later. Dat gat is de motor van het werk."
+      ],
+      [
+        "De tussenruimte",
+        "De ruimte tussen het werk en de kijker. Wanneer raakt een werk die ruimte? De tolkinstallatie, de GIF-scriptie, de binnenkamer — ze vragen allemaal wat er in dat gat gebeurt."
+      ],
+      [
+        "Meta-time",
+        "Een parallelle tijdlijn naast de werkelijkheid, met herinnering, verwachting, verbeelding. Elk hoofd heeft zijn eigen meta-time, en daarom is communicatie altijd een vertaalprobleem."
+      ],
+      [
+        "De tijdelijke heilige gemeenschap",
+        "Gallaudet. De Deaflympics. DovenExpo. L’Altro Spazio op vrijdagavond. Het dorp dat oplost. Het groen dat niet meer terug te scheiden is in blauw en geel."
+      ]
+    ],
+    "timeline": [
+      [
+        "2000",
+        "Gewoon Doof, een documentaire van Leendert Pot — vastgelegd op mijn dertiende, op twee scholen tegelijk. De film draait op IDFA, Amsterdam."
+      ],
+      [
+        "2005",
+        "Gallaudet University, Washington DC. De enige dovenuniversiteit ter wereld. Geen tolken. Geen time-lag. Alles direct."
+      ],
+      [
+        "2006–2012",
+        "VJ DR Blu. Live beeld tijdens optredens in clubs en op festivals — trilling en sfeer vertaald naar realtime video. Warm/koud, blij/chagrijnig, pop-art-abstract."
+      ],
+      [
+        "2008–2013",
+        "Gerrit Rietveld Academie, Amsterdam. Afdeling Audio Visueel. Scriptie: Behind the GIF Images and Sign Language — genomineerd voor de Rietveld Thesis Prize 2013."
+      ],
+      [
+        "2010–2012",
+        "Performance Rietveld Uncut, Brakke Grond. Groepstentoonstelling OMG, de Oude Kerk, Amsterdam. Storage Space Exhibition #4."
+      ],
+      [
+        "2011",
+        "De Gebarentaaltolk en Ik — driekanaals video-installatie. Een gedicht uit een droom, vertaald door twee tolken, apart opgenomen en gesynchroniseerd, alle drie tegelijk te zien. De eerste keer dat ik naar mijn eigen taal kon kijken zonder de vertaalvertraging."
+      ],
+      [
+        "2012",
+        "Ik Gebaar, Ik Leef / I Sign, I Live — lange documentaire, co-regie met Anja Hiddinga (interviewer en co-regisseur). Prijzen in Moskou (2012), Palermo (2013) en Seattle (2014)."
+      ],
+      [
+        "2013",
+        "DovenExpo, Amsterdam — mede georganiseerde tentoonstelling van 13 dove kunstenaars, 46 werken. Kleine solotentoonstelling, MuteSounds Festival, Scheveningen. Eindexamenexpositie, Rietveld. De Gebarentaaltolk en Ik vertoond op het Sadho Poetry Film Festival, New Delhi."
+      ],
+      [
+        "2013",
+        "Artifical — fotografie. Technologie brengt ons in de wereld van de illusie. Alles wordt nep, en dat is de bron van inspiratie, geen probleem."
+      ],
+      [
+        "2013–2015",
+        "NDSM-werf, Amsterdam (Kunststad, M10). Een complete container overgenomen en omgebouwd tot een door doven geleid gedeeld atelier — dove meerderheid als uitgangspunt, horende kunstenaars welkom als minderheid. De laatste Amsterdamse basis voordat Italië de grootste aantrekkingskracht kreeg."
+      ],
+      [
+        "2014–2016",
+        "Van Abbemuseum, Eindhoven. Maandelijkse rondleidingen in NGT door tentoonstellingen, waaronder Exploded City van Ahmet Öğüt. Elke eerste zondag van de maand."
+      ],
+      [
+        "2015",
+        "Here & There — korte documentaire. Een dove tweeling in een sloppenwijk in Addis Abeba en dove zussen op een boerderij in Groningen. Vertoond op The Other Film Festival. Retrieve My Time vertoond tijdens Young Art Night, Van Abbemuseum."
+      ],
+      [
+        "2015",
+        "L’Altro Spazio (via Nazario Sauro, Bologna) medeopgericht met Nunzia Vannuccini. Toegankelijkheid als uitgangspunt: braillemenu’s, Italiaanse Gebarentaal. CinePortoBoff, een seizoensgebonden openluchtlocatie, elke zomer sinds 2015. Opgenomen in Lonely Planet."
+      ],
+      [
+        "2016",
+        "A Place Beyond Walls — programma gecureerd bij L’Altro Spazio voor ART CITY Bologna, in drie delen (video, performance, fotografie), waaronder Claim a Piece of Territory. Deconstructing Presence — performance in Museum Boerhaave, Leiden, samen met professor Douwe Draaisma."
+      ],
+      [
+        "2018",
+        "Twee nieuwe locaties onder L’Altro Spazio: al Pratello (tweede barlocatie) en Mamma Mia!, een keukenlab bij via Nazario Sauro. Mamma Mia! verkocht tijdens corona."
+      ],
+      [
+        "2018",
+        "Guasto Village, containerbar — tijdelijke installatie binnen het stedelijke vernieuwingsproject van Bologna."
+      ],
+      [
+        "2019",
+        "Hush – Dialoghi Possibili — installatie bij L’Altro Spazio al Pratello voor ART CITY Bologna, gecureerd door Lucilla Boschi en Fabio Fornasari."
+      ],
+      [
+        "2020",
+        "Kalokagathia — videoportretten, meerkanaals installatie. Negen medemakers gefilmd in intieme videoportretten over het oud-Griekse ideaal van schoonheid en goedheid in harmonie."
+      ],
+      [
+        "2022",
+        "L’Altro Spazio neemt de locatie van Bar Osvaldo over, oktober 2022."
+      ],
+      [
+        "2022",
+        "Gastfacilitator, Kunstinstituut Melly, Rotterdam — de onderdelen in Nederlandse Gebarentaal bij Shaping Words, Melting Words, een reeks van Raffia Li."
+      ],
+      [
+        "2024",
+        "Productontwerper (deeltijd), TYD, Amsterdam — aan een speelse digitale app om gebarentaal te leren."
+      ],
+      [
+        "2025",
+        "Virtual Park — een park dat niet bestaat, in drie versies."
+      ],
+      [
+        "2025",
+        "Sensory Dialogues — microresidentie van zeven dagen in Bologna, georganiseerd en gecureerd. Vijf Nederlandse kunstenaars (drie doof, twee horend). Thema: hoe neem ik de wereld waar, en hoe doen anderen dat? Gebarentaal als artistiek medium. Ondersteund door Culture Moves Europe. Afgesloten met een publieke presentatie."
+      ],
+      [
+        "2025",
+        "L’Altro Spazio omgevormd tot coöperatief platform — na tien jaar als commerciële onderneming maakt het plaats voor een nieuw model."
+      ],
+      [
+        "2026",
+        "SignSymphony — browserkunstwerk: gebarentaal vertaald naar 100.000 deeltjes, in realtime."
+      ],
+      [
+        "2026",
+        "Fuori Traccia, een muziekprogramma bij L’Altro Spazio dat ik samenstel: DJ-sets buiten elke categorie, op zaterdag sinds oktober 2026."
+      ],
+      [
+        "2026",
+        "Crip Minds — publicatie over disability-cultuur, actief en publicerend."
+      ]
+    ],
+    "portrait": [
+      "Jascha Blume in een rood werkschort in de kale ruimte van een bar, met gelaste metalen frames om hem heen.",
+      "Een bar bouwen, 2022"
+    ],
+    "recognition": [
+      [
+        "Prijzen",
+        [
+          "Best Full-length Documentary, Breaking Down Barriers International Disability Film Festival, Moskou, 2012 (Ik gebaar, ik leef)",
+          "Best Film (Albatros-jury) en Special Prize (studentenjury), Sole Luna, Palermo, 2013 (Ik gebaar, ik leef)",
+          "Best Documentary, Seattle Deaf Film Festival, 2014 (Ik gebaar, ik leef)",
+          "Genomineerd voor de Rietveld Scriptieprijs, 2013 (Behind the GIF)"
+        ]
+      ],
+      [
+        "Vertoningen",
+        [
+          "Sadho Poetry Film Festival, New Delhi, 2013 (De Gebarentaaltolk en Ik)",
+          "The Other Film Festival (Here & There)",
+          "Young Art Night, Van Abbemuseum, Eindhoven, 2015 (Retrieve My Time)"
+        ]
+      ],
+      [
+        "Instellingen en samenwerkingen",
+        [
+          "Van Abbemuseum, Eindhoven",
+          "Kunstinstituut Melly, Rotterdam",
+          "Museum Boerhaave, Leiden",
+          "ART CITY Bologna",
+          "Comune di Bologna",
+          "Bologna Design Week",
+          "IDFA",
+          "Goethe-Institut",
+          "Nederlandse ambassade",
+          "Creative Europe",
+          "Europese Commissie"
+        ]
+      ],
+      [
+        "Publicaties en plekken",
+        [
+          "Mister Motley (essay, 2014)",
+          "Lonely Planet Bologna (L’Altro Spazio)",
+          "de Oude Kerk, Amsterdam (groepstentoonstelling OMG, 2012)",
+          "Brakke Grond, Amsterdam (Rietveld Uncut, 2010)"
+        ]
+      ]
+    ],
+    "texts": {
+      "intro": "Twee korte teksten over toegankelijkheid, auteurschap en waarneming.",
+      "items": [
+        [
+          "Accessibility Is Not a Checklist",
+          "€24, bestellen per e-mail"
+        ],
+        [
+          "Accessibility as Authorship",
+          "Op aanvraag"
+        ]
+      ]
+    },
+    "quote_note": "Over onzichtbare geluidswerelden"
+  }
+}

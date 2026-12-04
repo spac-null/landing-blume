@@ -8,3 +8,11 @@ Thumbs.db
 
 # Duplicate browser downloads, e.g. "file (1).html", "file (2).pdf"
 * (*).*
+dist/
+dist-sheet/
+
+# Internal notes, never public (repo is public)
+notes/
+DNA.md
+PROMPTS.md
+PROPOSAL.md

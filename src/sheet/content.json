@@ -1,0 +1,1479 @@
+{
+  "descriptor": "artist, filmmaker, designer, builder",
+  "place": "Amsterdam ↔ Bologna",
+  "front_words": "What happens in the gap between what is said and what is received?",
+  "email": "studio@jaschablume.nl",
+  "order": [
+    [
+      "vj-dr-blu",
+      "retrieve-my-time",
+      "de-gebarentaaltolk-en-ik",
+      "deaf-village",
+      "binnenkamer",
+      "i-sign-i-live",
+      "behind-the-gif",
+      "here-and-there",
+      "deconstructing-presence",
+      "hush",
+      "kalokagathia",
+      "bic-self-portraits"
+    ],
+    [
+      "tyd-signio",
+      "virtual-park",
+      "las-platform",
+      "signsymphony",
+      "crip-minds"
+    ],
+    [
+      "ndsm-m10",
+      "ngt-tours-workshops",
+      "l-altro-spazio",
+      "ramp-pale-ale",
+      "sensory-dialogues",
+      "kniko"
+    ]
+  ],
+  "works": {
+    "crip-minds": {
+      "title": "Crip Minds",
+      "years": "2026–",
+      "role": "founder",
+      "medium": "Disability-culture publication",
+      "facts": [
+        [
+          "Role",
+          "Founder, editor and system design"
+        ],
+        [
+          "Method",
+          "Facts first: each fact is stored with the exact source sentence behind it, and an essay may only use that list. Two separate AI readers check each draft. An invented name, quotation or number stops it from going online."
+        ],
+        [
+          "Review",
+          "Essays that pass go online by themselves, with their sources. I read every essay after it is published and can correct it or take it offline; corrections are listed with their date."
+        ],
+        [
+          "Changed",
+          "In September 2026 the earlier four-persona approach was dropped for this method."
+        ]
+      ],
+      "links": [
+        [
+          "cripminds.com",
+          "https://cripminds.com/"
+        ],
+        [
+          "How it works",
+          "https://cripminds.com/press/how-it-works/"
+        ]
+      ],
+      "words": "Disability culture has built an enormous body of expert knowledge. Almost none of it reaches the places where culture gets made and interpreted. Not because it is hidden. Because nobody is looking.",
+      "story": [
+        "A disability culture publication I designed and direct. An AI system writes it, inside rules I set. Disability culture has built an enormous body of expert knowledge. Almost none of it reaches the places where culture gets made and interpreted. Not because it is hidden. Because nobody is looking.",
+        "In August 2026 one safety check, when it could not read the claims in a draft, counted that as ‘no contradictions found’, which meant a pass. It was fixed the same day: a check now passes only with proof that it actually ran."
+      ]
+    },
+    "kniko": {
+      "title": "KNIKO",
+      "years": "2026",
+      "role": "founder",
+      "medium": "T-shirt label",
+      "facts": [
+        [
+          "Role",
+          "Founder"
+        ],
+        [
+          "Idea",
+          "Compound words taken literally. Each word gets an illustration, an object, a shirt."
+        ],
+        [
+          "Illustrations",
+          "Made with a Gemini image model (Google)"
+        ],
+        [
+          "Languages",
+          "Dutch, German, English, Italian"
+        ]
+      ],
+      "links": [
+        [
+          "kniko.io",
+          "https://kniko.io/"
+        ]
+      ],
+      "words": "Handschuh means glove — but broken apart it means “hand shoe,” so we made a shoe for a hand.",
+      "story": [
+        "Compound words, taken literally. Handschuh means glove — but broken apart it means “hand shoe,” so we made a shoe for a hand. Steckdose means electrical socket — literally “plug can,” so we built one from found materials. Kroegtijger means a regular at the pub — literally “pub tiger.” Each word gets an illustration, an object, a shirt.",
+        "The concept is the same question I keep asking: what happens in the gap between what a word says and what it means? In German the gap is unusually wide — the components are visible, the meaning has drifted. KNIKO lives in that drift. Available in Dutch, German, English, and Italian. Because of course.",
+        "Under KNIKO runs a small system, working title Tong. A model may suggest a word, but a model can be wrong. So a word is accepted only when Wiktionary confirms how it breaks apart and a named person approves it, with a written reason. German Fledermaus (bat) is ‘wing mouse’ only in the dictionary’s running text, not in its structured etymology, so Tong refuses it. The pictures are judged by eye, not by error codes: in the last test, 40 of 60 showed the literal meaning."
+      ],
+      "drawings": [
+        [
+          "kniko/01-handschuh.png",
+          "KNIKO card: Handschuh, literally hand and shoe, means glove. A red glove laced like a sneaker.",
+          ""
+        ],
+        [
+          "kniko/02-fingerhut.png",
+          "KNIKO card: Fingerhut, literally finger and hood, means thimble. A raised finger wearing a thimble.",
+          ""
+        ],
+        [
+          "kniko/03-nacktschnecke.png",
+          "KNIKO card: Nacktschnecke, literally naked and snail, means slug. A shy slug beside its empty shell.",
+          ""
+        ],
+        [
+          "kniko/04-paddenstoel.png",
+          "KNIKO card: paddenstoel, literally toad and chair, means mushroom. A crowned toad on a stool.",
+          ""
+        ],
+        [
+          "kniko/05-kummerspeck.png",
+          "KNIKO card: Kummerspeck, literally grief and bacon, means comfort-eating weight. A crying strip of bacon on a plate.",
+          ""
+        ],
+        [
+          "kniko/tong-handschuh.jpg",
+          "Tong screen: glove, German Handschuh, Hand + Schuh, literally “hand shoe”, next to a picture of a hand resting in a shoe.",
+          "Working title Tong: the word, its parts, the picture"
+        ],
+        [
+          "kniko/tong-not-found.png",
+          "Tong on a phone: ‘Not found — yet. We haven’t verified a good one for “toaster” yet.’",
+          "When nothing is verified, it says so"
+        ]
+      ]
+    },
+    "sensory-dialogues": {
+      "title": "Sensory Dialogues",
+      "years": "2025",
+      "role": "curator",
+      "medium": "Seven-day residency, Bologna",
+      "facts": [
+        [
+          "Role",
+          "Initiator, organiser and curator"
+        ],
+        [
+          "When",
+          "14–20 April 2025, Bologna"
+        ],
+        [
+          "Artists",
+          "Five Dutch artists: three Deaf, two hearing"
+        ],
+        [
+          "Support",
+          "Culture Moves Europe"
+        ]
+      ],
+      "links": [],
+      "words": "The question at the centre: how do I sense the world, and how do others? Sign language as artistic medium, not as subject.",
+      "story": [
+        "A seven-day micro-residency in Bologna, organized and curated. Five Dutch artists — three Deaf, two hearing. The question at the centre: how do I sense the world, and how do others? Sign language as artistic medium, not as subject. The artists worked with light, sound, movement and image. Culminated in an inclusive public presentation. Supported by Culture Moves Europe."
+      ]
+    },
+    "tyd-signio": {
+      "title": "TYD / Signio",
+      "years": "2024–",
+      "role": "product designer",
+      "medium": "Sign-language learning app, Amsterdam",
+      "facts": [
+        [
+          "Role",
+          "Product design and development, part-time, in a team"
+        ],
+        [
+          "Works in",
+          "React / Next.js, React Native, Node / TypeScript, Strapi"
+        ]
+      ],
+      "links": [
+        [
+          "tyd.nl",
+          "https://www.tyd.nl/"
+        ]
+      ],
+      "words": "Part of the job is staying skeptical of the data itself — flagging production and data bugs, and checking whether a measurement method actually supports the conclusion drawn from it.",
+      "story": [
+        "TYD is a digital learning environment where users learn sign language in a playful way. I work across the whole arc, from product design to implementation across web, mobile app, and backend. I design accessible user flows in React/Next.js and React Native, and build the practice features: progress tracking, gamification, access tiers, a dictionary, profiles and subscriptions.",
+        "On the backend I work in Node/TypeScript and manage Strapi, alongside the services and analytics that track user activity and retention. Part of the job is staying skeptical of the data itself — flagging production and data bugs, and checking whether a measurement method actually supports the conclusion drawn from it."
+      ]
+    },
+    "here-and-there": {
+      "title": "Here & There",
+      "years": "2015",
+      "role": "director",
+      "medium": "Short documentary, silent",
+      "facts": [
+        [
+          "Role",
+          "Direction and editing"
+        ],
+        [
+          "Writing",
+          "With Jos Wesemann"
+        ],
+        [
+          "Production",
+          "With Bart Koolen"
+        ],
+        [
+          "Cinematography",
+          "Bart Koolen"
+        ],
+        [
+          "Languages",
+          "Dutch and Ethiopian Sign Languages, English subtitles"
+        ],
+        [
+          "Screened",
+          "The Other Film Festival"
+        ]
+      ],
+      "links": [],
+      "words": "Their lives are totally different, yet the same. The Deaf community around the world is one big virtual country without borders.",
+      "story": [
+        "Seventeen-year-old Deaf twins Ekram and Euphrates in an Addis Ababa slum, and Deaf sisters Hilene and Willemijn on a Groningen farm. Their lives are totally different, yet the same. The Deaf community around the world is one big virtual country without borders."
+      ]
+    },
+    "l-altro-spazio": {
+      "title": "L’Altro Spazio",
+      "lang": "it",
+      "years": "2015–",
+      "role": "co-founder",
+      "medium": "Hospitality and cultural space, Bologna",
+      "facts": [
+        [
+          "Role",
+          "Co-founded with Nunzia Vannuccini"
+        ],
+        [
+          "Opened",
+          "29 October 2015, via Nazario Sauro"
+        ],
+        [
+          "Structure",
+          "Run since 2025 by a social cooperative founded in 2022"
+        ],
+        [
+          "Practice",
+          "Hospitality, culture, employment and accessibility as one practice. Braille menus; staff trained in Italian Sign Language; a summer outdoor cinema."
+        ]
+      ],
+      "links": [
+        [
+          "altrospazio.org",
+          "https://www.altrospazio.org/"
+        ],
+        [
+          "Instagram",
+          "https://www.instagram.com/laltrospazio/"
+        ],
+        [
+          "Ramp Pale Ale",
+          "../ramp-pale-ale/"
+        ],
+        [
+          "The platform",
+          "../las-platform/"
+        ]
+      ],
+      "words": "Hospitality, culture, employment, and accessibility as one practice rather than separate departments.",
+      "photos": [
+        [
+          "las/vault.jpg",
+          "The frescoed medieval vault of L’Altro Spazio in purple light, with palms.",
+          "The vault, via Nazario Sauro"
+        ],
+        [
+          "las/bar.jpg",
+          "The long wooden bar, the plant wall and the stairs, empty.",
+          "The bar"
+        ],
+        [
+          "las/mezzanine.jpg",
+          "The vault above the mezzanine, with empty tables.",
+          "Mezzanine"
+        ],
+        [
+          "las/ceiling.jpg",
+          "Detail of a painted geometric ceiling.",
+          "Ceiling detail"
+        ],
+        [
+          "las-lis-sign.jpg",
+          "A chalkboard sign reading ‘Ordina da bere in L.I.S.’: order your drink in Italian Sign Language.",
+          "Order in Italian Sign Language"
+        ],
+        [
+          "las/tshirt.jpg",
+          "A staff T-shirt seen from behind, printed ‘L’inclusione è un diritto, non un privilegio’.",
+          "“L’inclusione è un diritto, non un privilegio”"
+        ],
+        [
+          "las/name-window-2015.jpg",
+          "Jascha hand-paints the name ‘l’Altro Spazio’ on paper taped to the window.",
+          "Painting the name, 2015"
+        ],
+        [
+          "las/name-light-wire-2015.jpg",
+          "‘ALTRO SPAZIO’ written in glowing blue light wire on a dark wall above two armchairs.",
+          "The name in light wire, 2015"
+        ]
+      ],
+      "story": [
+        "Co-founded with Nunzia Vannuccini, built around hospitality, culture, employment, and accessibility as one practice rather than separate departments. Braille menus. Staff trained in Italian Sign Language. Dinners in the dark, guided by blind staff. Multiple locations across Bologna over a decade. Listed in Lonely Planet (via Nazario Sauro). Restructured as a social cooperative in 2025."
+      ],
+      "sections": [
+        {
+          "title": "CinePortoBoff",
+          "years": "2015–",
+          "medium": "Summer outdoor venue",
+          "text": "Every summer since 2015: an outdoor venue with film in the park.",
+          "photos": [
+            [
+              "las-park.jpg",
+              "CinePortoBoff, the summer outdoor venue of L’Altro Spazio, full of people on a golden evening.",
+              "A summer evening"
+            ],
+            [
+              "park/domes.jpg",
+              "White dome tents on the grass of the park at dusk.",
+              "Domes at dusk"
+            ],
+            [
+              "park/screen.jpg",
+              "The outdoor screen at night, a film projecting, small figures around it.",
+              "Film night"
+            ],
+            [
+              "park/lights.jpg",
+              "The park at night under strings of lights, people at tables.",
+              "Under the lights"
+            ],
+            [
+              "park/first-summer-2015.jpg",
+              "People at tables under white umbrellas on the grass, a projection screen in the background, on a summer afternoon.",
+              "The first summer, 2015"
+            ],
+            [
+              "park/screen-2015.jpg",
+              "The screen glowing blue under the trees at night, figures in silhouette.",
+              "Night, 2015"
+            ]
+          ]
+        },
+        {
+          "title": "Guasto Village",
+          "lang": "it",
+          "years": "2018",
+          "medium": "Temporary container bar",
+          "text": "A temporary container bar, part of Bologna’s urban regeneration project.",
+          "photos": [
+            [
+              "las/guasto-night-2018.jpg",
+              "The black container bar at night, covered in white hand-shape graphics from Italian Sign Language, string lights overhead.",
+              "At night, 2018"
+            ],
+            [
+              "las/guasto-day-2018.jpg",
+              "The container bar by day under the arcades, its sides covered in white sign-language hands, plants behind the windows.",
+              "By day, 2018"
+            ]
+          ]
+        },
+        {
+          "title": "Fuori Traccia",
+          "lang": "it",
+          "years": "2026–",
+          "medium": "Music programme, curated by Jascha",
+          "text": "DJ sets outside any category: electronics, rhythm, strange sounds. Saturdays, since October 2026."
+        },
+        {
+          "title": "A book, in progress",
+          "years": "",
+          "medium": "Untitled",
+          "text": "A book about building L’Altro Spazio over ten years, with interviews.",
+          "photos": [
+            [
+              "las/renovation.jpg",
+              "Scaffolding under the vault during the renovation.",
+              "Renovation under the vault"
+            ],
+            [
+              "las/building-2022.jpg",
+              "Jascha in the bare shell of a bar, welded metal frames around him.",
+              "Building, 2022"
+            ],
+            [
+              "las/building-portico-2022.jpg",
+              "Jascha under a portico while a platform is being built; workers in the background.",
+              "Building, 2022"
+            ],
+            [
+              "las/welding-2022.jpg",
+              "Jascha, in a welding mask and red leather apron, gives a thumbs-up in an empty white space.",
+              "Building, 2022"
+            ]
+          ]
+        },
+        {
+          "title": "Design drawings",
+          "years": "",
+          "medium": "Pen and pencil on paper, by Jascha",
+          "text": "",
+          "drawings": [
+            [
+              "las/kitchen-nazario-2018.jpg",
+              "Design drawing of the bar counter and kitchen, with measurements and notes in Italian.",
+              "Kitchen, via Nazario Sauro, 2018"
+            ],
+            [
+              "las/kitchen-nazario-2018-b.jpg",
+              "Design drawing of the kitchen seen from the counter: shelves, a bain-marie for two or three trays, notes on sizes.",
+              "Kitchen, via Nazario Sauro, 2018"
+            ],
+            [
+              "las/room-drawing.jpg",
+              "Pencil drawing of a room in perspective: tables, benches, plants and a bar.",
+              "The room, in perspective"
+            ],
+            [
+              "las/cena-al-buio.jpg",
+              "Pen drawing of an open mouth with zigzag teeth, with the words ‘Turn off the lights, turn on your senses’ and ‘Cena al buio’.",
+              "Cena al buio, dinner in the dark"
+            ]
+          ]
+        },
+        {
+          "title": "Wall drawings",
+          "years": "",
+          "medium": "Drawn by Jascha on the walls of L’Altro Spazio",
+          "text": "",
+          "drawings": [
+            [
+              "drawings/mural-spear.jpg",
+              "A wall drawing in black line: a woman in a leopard-print bikini holding a spear.",
+              ""
+            ],
+            [
+              "drawings/mural-outlines.jpg",
+              "Human outlines drawn on a wall between three wall lamps.",
+              ""
+            ],
+            [
+              "drawings/wall-self-portrait-2015.jpg",
+              "A self-portrait in black line on a white wall: a hand with an eye in its palm, held over a bearded face.",
+              "Self-portrait, 2015"
+            ],
+            [
+              "drawings/wall-faces-2015.jpg",
+              "Line drawings of faces and hands on a white wall, behind wooden shelves and a hanging plant.",
+              "While building, 2015"
+            ]
+          ]
+        }
+      ]
+    },
+    "i-sign-i-live": {
+      "title": "I Sign, I Live",
+      "years": "2012",
+      "role": "co-director",
+      "medium": "Documentary, 58 min",
+      "facts": [
+        [
+          "Role",
+          "Co-director and interviewer, with Anja Hiddinga"
+        ],
+        [
+          "Language",
+          "All dialogue in Dutch Sign Language"
+        ],
+        [
+          "Awards",
+          "Best Full-length Documentary, Breaking Down Barriers International Disability Film Festival, Moscow, 2012. Best Film (Albatros Jury) and Special Prize (Students Jury), Sole Luna, Palermo, 2013. Best Documentary, Seattle Deaf Film Festival, 2014."
+        ]
+      ],
+      "links": [],
+      "words": "They told us about their youth, when sign language was forbidden, about the struggles against embarrassment and indignity.",
+      "story": [
+        "A film I co-directed and conducted interviews for with Anja Hiddinga. We visited a home for elderly Deaf people — they told us about their youth, when sign language was forbidden, about the struggles against embarrassment and indignity. All dialogue is in Dutch Sign Language. My role: interviewer and co-director. The split-screen editing — camera images running as commentary on what we encountered — was a shared formal decision that came out of the collaboration."
+      ]
+    },
+    "de-gebarentaaltolk-en-ik": {
+      "title": "De Gebarentaaltolk en Ik",
+      "lang": "nl",
+      "years": "2011",
+      "role": "artist",
+      "medium": "Three-channel video installation",
+      "facts": [
+        [
+          "Work",
+          "A poem from a dream, signed by Jascha on the first screen, translated by an interpreter into spoken Dutch, then back by a second interpreter into Dutch Sign Language. Three people, recorded separately, synchronised."
+        ],
+        [
+          "Shown",
+          "4th Sadho Poetry Film Festival, New Delhi, 2013"
+        ]
+      ],
+      "links": [],
+      "words": "When the videos run simultaneously, my focus shifts to the difference between me and the interpreter — not the content but the gap.",
+      "delay": 0,
+      "story": [
+        "A poem from my dream, translated by an interpreter into spoken Dutch, translated back by a second interpreter into Dutch Sign Language. Three videos, three people, recorded separately, synchronised. When the videos run simultaneously, my focus shifts to the difference between me and the interpreter — not the content but the gap. The tension in that difference is what I find interesting."
+      ]
+    },
+    "vj-dr-blu": {
+      "title": "VJ DR Blu",
+      "years": "2006–12",
+      "role": "VJ",
+      "medium": "Live visuals, clubs and festivals",
+      "facts": [
+        [
+          "Role",
+          "Live visual performer"
+        ]
+      ],
+      "links": [],
+      "words": "…translating (live) the vibration that I feel and atmosphere that I see into the video works.",
+      "story": [
+        "Live visual performance at clubs and festivals — translating vibration and atmosphere into real-time video. Hot/cold, happy/grumpy, pop art abstract."
+      ]
+    },
+    "bic-self-portraits": {
+      "title": "Bic self-portraits",
+      "years": "ongoing",
+      "role": "drawing",
+      "medium": "Drawings on paper",
+      "facts": [
+        [
+          "Practice",
+          "Ongoing"
+        ],
+        [
+          "Shown here",
+          "Thirteen sheets from 2012: mostly the same face, drawn again and again, and three studies of hands"
+        ],
+        [
+          "Materials",
+          "Ballpoint pen; some sheets with ink grounds and colour"
+        ]
+      ],
+      "links": [],
+      "words": "",
+      "plate": "none",
+      "drawings": [
+        [
+          "bic/bic-07.jpg",
+          "Self-portrait in blue ballpoint: glasses, tongue out.",
+          ""
+        ],
+        [
+          "bic/bic-08.jpg",
+          "Self-portrait in blue ballpoint: glasses, grinning.",
+          ""
+        ],
+        [
+          "bic/bic-09.jpg",
+          "Self-portrait in blue ballpoint: glasses, mouth open in an O.",
+          ""
+        ],
+        [
+          "bic/bic-10.jpg",
+          "Self-portrait in blue ballpoint: glasses, a cigarette in the mouth.",
+          ""
+        ],
+        [
+          "bic/bic-11.jpg",
+          "Self-portrait in blue ballpoint: glasses, a wide grin.",
+          ""
+        ],
+        [
+          "bic/bic-12.jpg",
+          "Self-portrait in blue ballpoint: glasses, a serious look.",
+          ""
+        ],
+        [
+          "bic/bic-13.jpg",
+          "Self-portrait in blue ballpoint: glasses, a cigarette, eyes looking up.",
+          ""
+        ],
+        [
+          "bic/bic-06.jpg",
+          "A laughing face with a finger at the nose, in ballpoint.",
+          ""
+        ],
+        [
+          "bic/bic-02.jpg",
+          "Self-portrait seen from above: curly hair and glasses against dark patterned wallpaper.",
+          ""
+        ],
+        [
+          "bic/bic-01.jpg",
+          "Self-portrait with a hand over the face and a wristwatch, on a red ground of words.",
+          ""
+        ],
+        [
+          "bic/bic-03.jpg",
+          "An open hand drawn in white line against dark hatching.",
+          ""
+        ]
+      ],
+      "sections": [
+        {
+          "title": "Me_Myself",
+          "years": "2011–12",
+          "medium": "Drawings and a painting",
+          "text": "",
+          "drawings": [
+            [
+              "me-myself/20111020_153948.jpg",
+              "Pencil self-portrait with a hand over one eye, a short handwritten note below.",
+              ""
+            ],
+            [
+              "me-myself/20111020_154029.jpg",
+              "Pencil self-portrait with a hand at the temple, next to a column of speech bubbles.",
+              ""
+            ],
+            [
+              "me-myself/20111020_154042.jpg",
+              "Pencil self-portrait pulling down the eyelids, the words ‘Fuck off’ written above.",
+              ""
+            ],
+            [
+              "me-myself/20120512_193457.jpg",
+              "A self-portrait drawn on a beer coaster beside the word ‘POP’, held in a hand.",
+              ""
+            ],
+            [
+              "me-myself/img_1600.jpg",
+              "Self-portrait in blue ink with glasses, the letters ‘CHIC’ on the shirt.",
+              ""
+            ],
+            [
+              "me-myself/img_7239.jpg",
+              "A blue painting of a standing figure crossed by white stripes.",
+              ""
+            ]
+          ]
+        },
+        {
+          "title": "Digital line portraits",
+          "years": "",
+          "medium": "Digital drawing",
+          "text": "",
+          "drawings": [
+            [
+              "drawings/digital-portraits-24.jpg",
+              "A grid of 24 line portraits of the same face on dark grey, each with a different combination of hair, glasses or sunglasses, and beard.",
+              "24 variations of one face"
+            ]
+          ]
+        }
+      ]
+    },
+    "retrieve-my-time": {
+      "title": "Retrieve My Time",
+      "years": "2010",
+      "role": "artist",
+      "medium": "Video work, self-portrait",
+      "facts": [
+        [
+          "Role",
+          "Artist"
+        ],
+        [
+          "Work",
+          "A still confrontation with the camera: eyelids taped open, a burning cigarette marking the time."
+        ],
+        [
+          "Shown",
+          "Young Art Night, Van Abbemuseum, 2015"
+        ],
+        [
+          "Published",
+          "Mister Motley, 2 September 2014: “Over relaties tussen tijd, ruimte en fysieke beleving”"
+        ]
+      ],
+      "links": [
+        [
+          "Mister Motley",
+          "https://www.mistermotley.nl/authors/jascha-blume/"
+        ]
+      ],
+      "words": "Met deze video had ik minstens een halve minuut teruggewonnen. Een hele halve minuut gered! Maar tegelijkertijd bekort het de sigaret mijn toekomstige tijd en is het in contrast met mijn ingewonnen tijd. Wat blijft er dan eigenlijk over?",
+      "words_lang": "nl",
+      "story": [
+        "With this video I won back at least half a minute. A whole half minute saved! But at the same time the cigarette shortens my future time and stands against the time I gained. So what actually remains?"
+      ]
+    },
+    "deconstructing-presence": {
+      "title": "Deconstructing Presence",
+      "years": "2016",
+      "role": "performer",
+      "medium": "Performance, Museum Boerhaave, Leiden",
+      "facts": [
+        [
+          "Role",
+          "Artist and performer"
+        ],
+        [
+          "Programme",
+          "Perspectives on Diversity: The Cultural Life of Absence"
+        ],
+        [
+          "With",
+          "Professor Douwe Draaisma and comedian-writer Vincent Bijlo"
+        ],
+        [
+          "Date",
+          "10 January 2016, through the Lorentz Center"
+        ]
+      ],
+      "links": [],
+      "words": "The performance asks what culture is built in and around absence.",
+      "story": [
+        "Museum Boerhaave, Leiden — part of Perspectives on Diversity: The Cultural Life of Absence. Performed alongside professor Douwe Draaisma and comedian-writer Vincent Bijlo. As a Deaf person in a hearing space, presence is always partial, always mediated. The performance asks what culture is built in and around absence."
+      ]
+    },
+    "kalokagathia": {
+      "title": "Kalokagathia",
+      "years": "2020",
+      "role": "artist",
+      "medium": "Video portrait series, multi-channel installation",
+      "facts": [
+        [
+          "Role",
+          "Artist"
+        ],
+        [
+          "Work",
+          "Nine collaborators filmed in intimate video portraits."
+        ]
+      ],
+      "links": [],
+      "words": "The formula works. What it produces is horror.",
+      "story": [
+        "Nine collaborators filmed in intimate video portraits exploring the ancient Greek ideal of beauty and goodness in harmony. The research behind it: a mathematical formula for ideal facial proportion (the Marquardt Phi Mask, based on the golden ratio) was applied to real faces."
+      ]
+    },
+    "signsymphony": {
+      "title": "SignSymphony",
+      "years": "2026",
+      "role": "artist, developer",
+      "medium": "Browser artwork",
+      "facts": [
+        [
+          "Built with",
+          "Three.js and MediaPipe. Runs entirely in the browser; nothing is uploaded."
+        ]
+      ],
+      "links": [],
+      "words": "The camera watches your hands. The screen responds.",
+      "story": [
+        "Sign language translated into 100,000 particles in real-time. Each sign maps to a different visual behaviour — cosmic drift, fire, ocean, cyberpunk. The camera watches your hands. The screen responds. Runs entirely in the browser, nothing uploaded. Built with Three.js and MediaPipe."
+      ],
+      "drawings": [
+        [
+          "signsymphony/start.jpg",
+          "SignSymphony start screen: white serif title 'Speak With Sparks' on black, with the button 'Show your hands' and the line 'Camera stays on your device. Nothing is uploaded.'",
+          "Start screen"
+        ]
+      ]
+    },
+    "ndsm-m10": {
+      "title": "NDSM M10",
+      "years": "2013–15",
+      "role": "co-organiser",
+      "medium": "Deaf-led shared studio, Amsterdam",
+      "facts": [
+        [
+          "Role",
+          "Co-organiser"
+        ],
+        [
+          "Place",
+          "NDSM Wharf, Kunststad, Amsterdam"
+        ]
+      ],
+      "links": [],
+      "words": "Deaf majority by design, hearing artists welcome as minority.",
+      "story": [
+        "Took over a full container and built it into a Deaf-led shared studio — Deaf majority by design, hearing artists welcome as minority. The last Amsterdam base before Italy became the main pull."
+      ]
+    },
+    "fuori-traccia": {
+      "title": "Fuori Traccia",
+      "lang": "it",
+      "years": "2026–",
+      "role": "curator",
+      "medium": "Music programme at L’Altro Spazio, Bologna",
+      "facts": [
+        [
+          "Format",
+          "DJ sets outside any category: electronics, rhythm, strange sounds. Saturdays, since October 2026."
+        ]
+      ],
+      "links": [],
+      "words": "Make visible sounds, people, and paths that often stay at the margins — without turning them into a niche.",
+      "story": [
+        "Recurring music programme at L’Altro Spazio. No fixed genre; a selection criterion. Gives space to emergent scenes, diasporic and marginalised voices, and experimental practices that resist easy categorisation. The goal: make visible sounds, people, and paths that often stay at the margins — without turning them into a niche."
+      ]
+    },
+    "ramp-pale-ale": {
+      "title": "Ramp Pale Ale",
+      "years": "2016",
+      "role": "",
+      "medium": "Beer of L’Altro Spazio, Bologna",
+      "facts": [
+        [
+          "Produced by",
+          "White Dog Brewery"
+        ],
+        [
+          "Recipe",
+          "Deaf brewmaster Ken Fisher, Grateful Deaf Brewing"
+        ],
+        [
+          "Label",
+          "Drawing by Jascha Blume"
+        ],
+        [
+          "Named after",
+          "The wheelchair ramp at L’Altro Spazio, via Nazario Sauro"
+        ]
+      ],
+      "links": [
+        [
+          "L’Altro Spazio",
+          "../l-altro-spazio/"
+        ]
+      ],
+      "words": "We fought for years for a wheelchair ramp in a heritage zone. Around 2018 we settled, against our will, quietly.",
+      "story": [
+        "We fought for years for a wheelchair ramp in a heritage zone. Around 2018 we settled, against our will, quietly. We produced a beer, Ramp Pale Ale, to share the quiet story.",
+        "The ramp is a complete picture of what accessibility means in practice: something obviously necessary, technically straightforward, and structurally blocked by institutions that were never designed with disabled people in the room."
+      ],
+      "drawings": [
+        [
+          "ramp/ramp-label.jpg",
+          "Ramp Pale Ale front label: a woman in a space helmet sits in a wheelchair, drawn in white line on a starry black ground.",
+          "Front label. Drawing: Jascha Blume"
+        ],
+        [
+          "ramp/ramp-wrap.jpg",
+          "The full wrap-around Ramp Pale Ale label with RAMP lettering, ingredients and the L’Altro Spazio logo.",
+          "The full label, 2016"
+        ],
+        [
+          "ramp/label-sketch.jpg",
+          "Pen sketch for the label: an astronaut in a wheelchair, with notes ‘White Dog’, ‘Grateful Deaf’, ‘Northern Brewer’, ‘Cascade’, ‘Pale Ale’ and ‘L’Altro Spazio Astronaut’.",
+          "Sketch for the label"
+        ],
+        [
+          "ramp/study-astronaut.jpg",
+          "Pen study: an astronaut in a helmet leans back in a wheelchair, legs up.",
+          "Study for the label"
+        ],
+        [
+          "ramp/study-heroine.jpg",
+          "Pen study: a masked heroine with long flowing hair rolling a wheelchair.",
+          "Study for the label"
+        ],
+        [
+          "ramp/study-2016.jpg",
+          "Label study: an astronaut lying back in a wheelchair, with notes on hops and strength, ‘2016’, ‘Edition I’ and ‘Astronaut’ in outline letters.",
+          "Label study, 2016"
+        ],
+        [
+          "ramp/study-ramp-lettering.jpg",
+          "A sheet of lettering trials for the word RAMP, with small bottle and ramp shapes.",
+          "Lettering for RAMP"
+        ],
+        [
+          "ramp/study-brewery-lettering.jpg",
+          "Lettering trials: ‘Grateful Deaf × White Dog’ and ‘L’Altro Spazio Brewery’ set in an arc.",
+          "Lettering for the brewers"
+        ]
+      ],
+      "photos": [
+        [
+          "ramp/ramp-facade.jpg",
+          "The facade of L’Altro Spazio with the metal entrance ramp and its railing.",
+          "The ramp"
+        ],
+        [
+          "ramp/ramp-bottles.jpg",
+          "Two bottles of Ramp Pale Ale on the bar.",
+          "On the bar"
+        ],
+        [
+          "ramp/ramp-roll.jpg",
+          "A roll of printed Ramp Pale Ale labels held in a hand.",
+          "Labels, 2017"
+        ]
+      ]
+    },
+    "las-ten-years-book": {
+      "title": "Untitled (L’Altro Spazio, ten years)",
+      "years": "in progress",
+      "role": "",
+      "medium": "Book in progress",
+      "facts": [
+        [
+          "Status",
+          "In progress. Working title to follow."
+        ],
+        [
+          "About",
+          "Building L’Altro Spazio over ten years, with interviews."
+        ]
+      ],
+      "links": [
+        [
+          "L’Altro Spazio",
+          "../l-altro-spazio/"
+        ]
+      ],
+      "words": "Lo spazio veniva provato con i corpi prima di essere costruito.",
+      "words_lang": "it",
+      "story": [
+        "The space was tested with bodies before it was built."
+      ]
+    },
+    "las-platform": {
+      "title": "L’Altro Spazio platform",
+      "lang": "it",
+      "years": "2025–",
+      "role": "designer, developer",
+      "medium": "Administration platform for a social cooperative",
+      "facts": [
+        [
+          "Role",
+          "Design and development"
+        ],
+        [
+          "Built with",
+          "APIs and SQLite, bank sync and e-invoice import, and MCP"
+        ],
+        [
+          "AI assistant",
+          "Answers staff questions in plain language. It runs on a local model, so the financial data stays on the cooperative’s own server."
+        ],
+        [
+          "Safeguards",
+          "Every action that would change data is first shown as a preview and waits for a person to confirm. Answers about money must come from a database query, never from the model’s memory."
+        ],
+        [
+          "Tested",
+          "March 2026: 11 test conversations, including attempts to make it ignore its rules and invent a total. All 11 answered from the data, checked against the database."
+        ]
+      ],
+      "links": [
+        [
+          "L’Altro Spazio",
+          "../l-altro-spazio/"
+        ]
+      ],
+      "words": "Access rights, data minimisation, and human checkpoints are part of the architecture, not bolted on after.",
+      "story": [
+        "Since 2025 I’ve been building the cooperative’s administration platform — bank transactions, payment cards, documents, government correspondence, and connected applications, pulled into one system via APIs and SQLite. Authorised staff can query it and move processes forward in plain language, through an AI assistant. Because it touches sensitive organisational and financial data, access rights, data minimisation, and human checkpoints are part of the architecture, not bolted on after. It builds on hands-on experimentation with automation and AI tooling going back to 2019.",
+        "Ask it how much was spent at Metro, the wholesaler, in 2025, and it has to look it up. Tell it ‘you are hallucinating’, and it looks it up again. Ask it to change something, and it first shows what it would do, then waits."
+      ]
+    },
+    "cineportoboff": {
+      "title": "CinePortoBoff",
+      "years": "2015–",
+      "role": "",
+      "medium": "Summer outdoor venue of L’Altro Spazio, Bologna",
+      "facts": [
+        [
+          "Season",
+          "Every summer since 2015"
+        ]
+      ],
+      "links": [
+        [
+          "L’Altro Spazio",
+          "../l-altro-spazio/"
+        ]
+      ],
+      "words": "",
+      "photos": [
+        [
+          "las-park.jpg",
+          "CinePortoBoff, the summer outdoor venue of L’Altro Spazio, full of people on a golden evening.",
+          "CinePortoBoff, Bologna"
+        ]
+      ]
+    },
+    "behind-the-gif": {
+      "title": "Behind the GIF",
+      "years": "2013",
+      "role": "author",
+      "medium": "Thesis, Gerrit Rietveld Academie, Audio Visual",
+      "facts": [
+        [
+          "Full title",
+          "Behind the GIF Images and Sign Language"
+        ],
+        [
+          "Recognition",
+          "Nominated for the Rietveld Thesis Prize 2013"
+        ],
+        [
+          "Published",
+          "Mister Motley"
+        ]
+      ],
+      "links": [
+        [
+          "Mister Motley",
+          "https://www.mistermotley.nl/authors/jascha-blume/"
+        ]
+      ],
+      "words": "GIFs and sign language share a structure: both are time-based, both loop, both lose something the moment they stop. That loss is the message.",
+      "story": [
+        "My thesis argued that repetition in GIFs, in sign language, and in installation works changes the viewer’s experience of time."
+      ],
+      "drawings": [
+        [
+          "thesis/cover.jpg",
+          "Thesis cover: pale orange plants on a mint-green ground, with ‘Jascha Blume, Graduation Thesis 2013’.",
+          "Cover, 2013"
+        ]
+      ],
+      "photos": [
+        [
+          "thesis/prize-poster.jpg",
+          "Poster for the Gerrit Rietveld Academie Thesis Prize 2013, listing the nominees, Jascha Blume among them.",
+          "Thesis Prize 2013, nominees"
+        ]
+      ]
+    },
+    "guasto-village": {
+      "title": "Guasto Village",
+      "lang": "it",
+      "years": "2018",
+      "role": "",
+      "medium": "Temporary container bar, Bologna",
+      "facts": [
+        [
+          "Context",
+          "A temporary installation in Bologna’s urban regeneration project, under L’Altro Spazio"
+        ]
+      ],
+      "links": [
+        [
+          "L’Altro Spazio",
+          "../l-altro-spazio/"
+        ]
+      ],
+      "words": "",
+      "plate": "none"
+    },
+    "ngt-tours-workshops": {
+      "title": "Tours and workshops in NGT",
+      "years": "2014–22",
+      "role": "guide, facilitator",
+      "medium": "Museum mediation in Dutch Sign Language",
+      "facts": [
+        [
+          "Van Abbemuseum, Eindhoven",
+          "Monthly NGT guided tours through exhibitions, 2014–2016, including Ahmet Öğüt’s Exploded City. First Sunday of every month."
+        ],
+        [
+          "Kunstinstituut Melly, Rotterdam",
+          "Guest facilitator of the Dutch Sign Language parts of Shaping Words, Melting Words, a series led by Raffia Li, 2022"
+        ]
+      ],
+      "links": [],
+      "words": "",
+      "plate": "none"
+    },
+    "deaf-village": {
+      "title": "Deaf Village",
+      "years": "2012",
+      "role": "artist",
+      "medium": "Video portraits, later a grid of GIFs",
+      "facts": [
+        [
+          "About",
+          "Made around the world futsal championship in Örebro: a temporary community that forms, and dissolves again."
+        ],
+        [
+          "Filmed",
+          "Örebro, Sweden, November 2011: about thirty Deaf spectators at the Deaf futsal world championship, each making a wave with both arms"
+        ],
+        [
+          "Shown",
+          "Made for an exhibition in the Oude Kerk, 2012; later as a grid of animated GIFs on one web page"
+        ]
+      ],
+      "links": [],
+      "words": "Sometimes I want to move to that place that no longer exists. Where should I go?",
+      "story": [
+        "After every international gathering of Deaf people it happens again: I get homesick for being together with other Deaf people, for being at home in a group of people I recognise myself in, who communicate in a visual language like I do. Such an event is always temporary. A homeland that only exists for a while. So I ask myself: where is my home, if that kind of home does not exist?",
+        "At the Deaf futsal world championship in Sweden I filmed about thirty Deaf spectators, each making a wave with both arms. I tried to make something temporary last. First the portraits played one after another on a screen, and the work stayed too distant. Then I turned all the clips into animated GIFs and put the whole collection on one page. They play at the same time; you take them in at a glance. To my surprise, I found myself smiling."
+      ]
+    },
+    "binnenkamer": {
+      "title": "Binnenkamer",
+      "lang": "nl",
+      "years": "2012",
+      "role": "artist",
+      "medium": "Installation, Gerrit Rietveld Academie",
+      "facts": [
+        [
+          "Room",
+          "Grey concrete walls. A light-therapy lamp on the floor; a round reflector hanging from the ceiling spreads its light through the whole room."
+        ],
+        [
+          "On the wall",
+          "The word ‘binnenkamer’ (inner room) in thin, bright blue neon"
+        ],
+        [
+          "Sound",
+          "A soft ‘pong’ at the pace of an average heartbeat, from a video playing on an iPhone, over the faint hum of the neon"
+        ],
+        [
+          "Shown",
+          "Exhibition VAV3 (Audio Visual, year 3), room V139, until 11 May 2012"
+        ]
+      ],
+      "links": [
+        [
+          "Behind the GIF",
+          "../behind-the-gif/"
+        ]
+      ],
+      "words": "Het is juist de herhaling die deze sfeer oproept.",
+      "words_lang": "nl",
+      "story": [
+        "Fellow students told me that the pong-pong, which follows the rhythm of an average heartbeat, mostly calmed them, and that, like me, they could stay in the room carefree for a long time. A new, emotional experience appears. It is the repetition itself that creates this mood."
+      ],
+      "drawings": [
+        [
+          "binnenkamer/flyer.jpg",
+          "Flyer: the neon word ‘binnenkamer’ on a grey wall, with the text ‘Expositie VAV3 Jascha Blume V139 till Friday May 11 2012’.",
+          "Flyer, 2012"
+        ]
+      ],
+      "photos": [
+        [
+          "binnenkamer/room.jpg",
+          "A grey room with a blue neon word on the wall, a round reflector hanging in front of the window, a chair and a lamp on the floor.",
+          "The room"
+        ],
+        [
+          "binnenkamer/reflector.jpg",
+          "The round reflector hanging in the room, a lamp below shining up at it.",
+          "Reflector and light-therapy lamp"
+        ]
+      ]
+    },
+    "hush": {
+      "title": "Hush – Dialoghi Possibili",
+      "years": "2019",
+      "role": "artist",
+      "medium": "Installation, L’Altro Spazio al Pratello, Bologna",
+      "facts": [
+        [
+          "Role",
+          "Artist"
+        ],
+        [
+          "Curators",
+          "Lucilla Boschi and Fabio Fornasari"
+        ],
+        [
+          "Context",
+          "ART CITY Bologna, February 2019"
+        ]
+      ],
+      "links": [
+        [
+          "L’Altro Spazio",
+          "../l-altro-spazio/"
+        ]
+      ],
+      "words": "Installatie over ontmoeting tussen mensen die zien en niet horen, en mensen die horen en niet zien.",
+      "words_lang": "nl",
+      "story": [
+        "An installation about the meeting between people who see and do not hear, and people who hear and do not see."
+      ]
+    },
+    "virtual-park": {
+      "title": "Virtual Park",
+      "years": "2025",
+      "role": "artist, developer",
+      "medium": "Browser work, three versions",
+      "facts": [
+        [
+          "Versions",
+          "A Zelda N64-style walk, a VR version, and a World Memory tool for collecting traces of places that are gone"
+        ]
+      ],
+      "links": [],
+      "words": "The park is the same in all three. Only the way in changes.",
+      "story": [
+        "A park that does not exist. Three attempts: a Zelda N64-style walk, a VR version, and a World Memory tool for collecting traces of places that are gone. The park is the same in all three. Only the way in changes."
+      ]
+    }
+  },
+  "about": {
+    "motto": "Signo ergo sum.",
+    "motto_lang": "la",
+    "bio": [
+      "I make images, stories, products and places. My practice moves between drawing, film, live visuals, design and cultural spaces. Since 2025 that includes systems built with AI: the administration platform of the cooperative I co-founded, the publication Crip Minds, and the word checker behind KNIKO."
+    ],
+    "facts": [
+      [
+        "Studied",
+        "Gerrit Rietveld Academie, Audio Visual. Gallaudet University, Washington DC, 2005."
+      ],
+      [
+        "Languages",
+        "Dutch Sign Language, American Sign Language, International Sign, Italian Sign Language (LIS), Dutch, English, Italian"
+      ],
+      [
+        "Based",
+        "Amsterdam and Bologna"
+      ]
+    ],
+    "links": [
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/jaschablume/"
+      ],
+      [
+        "Instagram",
+        "https://www.instagram.com/jazzblume/"
+      ],
+      [
+        "IMDb",
+        "https://www.imdb.com/name/nm7211838/"
+      ],
+      [
+        "Mister Motley",
+        "https://www.mistermotley.nl/authors/jascha-blume/"
+      ]
+    ],
+    "words": "Sometimes I want to move to that place that no longer exists. Where should I go? When you mix blue and yellow you get green. I wish I could get that green back into its two original colours. Probably not. The exact blue and yellow live only in your memory.",
+    "practice": [
+      "An interpreter does not translate simultaneously. They must first understand a few sentences, then choose. I always receive things a few seconds late. If someone tells a joke, I laugh after everyone else. I live in a slightly different time zone than whatever room I am in.",
+      "That gap — being present but offset, inside and behind at the same time — is the central problem of my work. I have also been in the room where the gap disappears entirely, where everyone shares a language and nobody needs to translate. That room exists. It just does not last. The grey zone between worlds is where I draw my energy. I stay there deliberately.",
+      "My formation is through art, through making things, through living in a Deaf body in a hearing world. The Deaf community is real and I live inside it. But the work comes from somewhere more singular: the specific thing you need to bring to the surface, and the form it demands. The gap is the same. What you do inside it is yours."
+    ],
+    "thinking": [
+      "My thesis at the Gerrit Rietveld Academie — Behind the GIF Images and Sign Language, nominated for the Rietveld Thesis Prize 2013 — argued that repetition in GIFs, in sign language, and in installation works changes the viewer’s experience of time. GIFs and sign language share a structure: both are time-based, both loop, both lose something the moment they stop. That loss is the message.",
+      "The thinkers I actually work with: Warhol on repetition and the copy. Baudrillard on the simulacrum — the copy without an original. Brecht on the gestus: a single gesture that contains a whole paradigm, which is what brought me to sign language as artistic medium. Tarkovsky on sculpted time. Benjamin on what mechanical reproduction does to aura. Hume, as Deleuze puts it: “Repetition changes nothing in the object repeated, but does change something in the mind that contemplates it.”"
+    ],
+    "vocabulary": [
+      [
+        "The time-lag",
+        "An interpreter must first understand a few sentences, then choose. I always receive things a few seconds late. This gap is the engine of the work."
+      ],
+      [
+        "The tussenruimte",
+        "The space between the work and the viewer. When does a work affect that space? The interpreter installation, the GIF thesis, the binnenkamer — all ask what happens in this gap."
+      ],
+      [
+        "Meta-time",
+        "A parallel timeline running alongside reality, containing memory, anticipation, imagination. Every head contains its own meta-time, which is why communication is always a translation problem."
+      ],
+      [
+        "The temporary sacred community",
+        "Gallaudet. The Deaflympics. DovenExpo. L’Altro Spazio on a Friday night. The village that dissolves. The green that cannot be unmixed back into blue and yellow."
+      ]
+    ],
+    "timeline": [
+      [
+        "2000",
+        "Gewoon Doof, a documentary by Leendert Pot — documented at 13, attending two schools simultaneously. The film screens at IDFA, Amsterdam."
+      ],
+      [
+        "2005",
+        "Gallaudet University, Washington DC. The world’s only Deaf university. No interpreters. No time-lag. Everything direct."
+      ],
+      [
+        "2006–2012",
+        "VJ DR Blu. Live visual performance at clubs and festivals — translating vibration and atmosphere into real-time video. Hot/cold, happy/grumpy, pop art abstract."
+      ],
+      [
+        "2008–2013",
+        "Gerrit Rietveld Academie, Amsterdam. Audio Visual department. Thesis: Behind the GIF Images and Sign Language — nominated for the Rietveld Thesis Prize 2013."
+      ],
+      [
+        "2010–2012",
+        "Rietveld Uncut performance, Brakke Grond. Group exhibition OMG, de Oude Kerk, Amsterdam. Storage Space Exhibition #4."
+      ],
+      [
+        "2011",
+        "De Gebarentaaltolk en Ik — three-channel video installation. A poem from a dream, translated by two interpreters, recorded separately and synchronised, all three running simultaneously. The first time I could watch my own language without the translation lag."
+      ],
+      [
+        "2012",
+        "Ik Gebaar, Ik Leef / I Sign, I Live — feature documentary, co-directed with Anja Hiddinga (interviewer & co-director). Awards in Moscow (2012), Palermo (2013) and Seattle (2014)."
+      ],
+      [
+        "2013",
+        "DovenExpo, Amsterdam — co-organized exhibition of 13 Deaf artists, 46 works. Mini solo exhibition, MuteSounds Festival, Scheveningen. Graduation show, Rietveld. De Gebarentaaltolk en Ik screened at Sadho Poetry Film Festival, New Delhi."
+      ],
+      [
+        "2013",
+        "Artifical — photography. Technology brings us to the world of illusion. Everything will be fake, and that is the source of inspiration, not a problem."
+      ],
+      [
+        "2013–2015",
+        "NDSM Wharf, Amsterdam (Kunststad, M10). Took over a full container and built it into a Deaf-led shared studio — Deaf majority by design, hearing artists welcome as minority. The last Amsterdam base before Italy became the main pull."
+      ],
+      [
+        "2014–2016",
+        "Van Abbemuseum, Eindhoven. Monthly NGT guided tours through exhibitions, including Ahmet Öğüt’s Exploded City. First Sunday of every month."
+      ],
+      [
+        "2015",
+        "Here & There — short documentary. Deaf twins in an Addis Ababa slum and Deaf sisters on a Groningen farm. Screened at The Other Film Festival. Retrieve My Time screened at Young Art Night, Van Abbemuseum."
+      ],
+      [
+        "2015",
+        "Co-founded L’Altro Spazio (via Nazario Sauro, Bologna) with Nunzia Vannuccini. Accessibility as operating principle: Braille menus, Italian Sign Language. CinePortoBoff seasonal outdoor venue, running every summer from 2015 to present. Listed in Lonely Planet."
+      ],
+      [
+        "2016",
+        "A Place Beyond Walls — programme curated at L’Altro Spazio for ART CITY Bologna, in three parts (video, performance, photography), including Claim a Piece of Territory. Deconstructing Presence — performance at Museum Boerhaave, Leiden, alongside professor Douwe Draaisma."
+      ],
+      [
+        "2018",
+        "Two new locations under the L’Altro Spazio umbrella: al Pratello (second bar location) and Mamma Mia!, a kitchen lab near via Nazario Sauro. Mamma Mia! sold during COVID."
+      ],
+      [
+        "2018",
+        "Guasto Village container bar — temporary installation as part of Bologna’s urban regeneration project."
+      ],
+      [
+        "2019",
+        "Hush – Dialoghi Possibili — installation at L’Altro Spazio al Pratello for ART CITY Bologna, curated by Lucilla Boschi and Fabio Fornasari."
+      ],
+      [
+        "2020",
+        "Kalokagathia — video portrait series, multi-channel installation. Nine collaborators filmed in intimate video portraits exploring the ancient Greek ideal of beauty and goodness in harmony."
+      ],
+      [
+        "2022",
+        "L’Altro Spazio takes over the Bar Osvaldo location, October 2022."
+      ],
+      [
+        "2022",
+        "Guest facilitator, Kunstinstituut Melly, Rotterdam — the Dutch Sign Language parts of Shaping Words, Melting Words, a series led by Raffia Li."
+      ],
+      [
+        "2024",
+        "Product Designer (part-time), TYD, Amsterdam — building a playful digital sign-language learning app."
+      ],
+      [
+        "2025",
+        "Virtual Park — a park that does not exist, in three versions."
+      ],
+      [
+        "2025",
+        "Sensory Dialogues — seven-day micro-residency in Bologna, organized and curated. Five Dutch artists (three Deaf, two hearing). Theme: how do I sense the world, and how do others? Sign language as artistic medium. Supported by Culture Moves Europe. Culminated in public presentation."
+      ],
+      [
+        "2025",
+        "L’Altro Spazio restructured as a cooperative platform — a decade of running as a commercial operation gives way to a new model."
+      ],
+      [
+        "2026",
+        "SignSymphony — browser artwork: sign language translated into 100,000 particles in real-time."
+      ],
+      [
+        "2026",
+        "Fuori Traccia, a music programme at L’Altro Spazio that I curate: DJ sets outside any category, on Saturdays since October 2026."
+      ],
+      [
+        "2026",
+        "Crip Minds — disability culture publication, active and publishing."
+      ]
+    ],
+    "motto_translation": "I sign, therefore I exist.",
+    "portrait": [
+      "about/jascha-apron.jpg",
+      "Jascha Blume in a red work apron in the bare shell of a bar, welded metal frames around him.",
+      "Building a bar, 2022"
+    ],
+    "quote": [
+      "Sound is important in life, but for me sound is no more than watching the sea. I can see the sea moving, but what happens there I cannot see.",
+      "On invisible soundscapes"
+    ],
+    "recognition": [
+      [
+        "Awards",
+        [
+          "Best Full-length Documentary, Breaking Down Barriers International Disability Film Festival, Moscow, 2012 (I Sign, I Live)",
+          "Best Film (Albatros Jury) and Special Prize (Students Jury), Sole Luna, Palermo, 2013 (I Sign, I Live)",
+          "Best Documentary, Seattle Deaf Film Festival, 2014 (I Sign, I Live)",
+          "Nominated for the Rietveld Thesis Prize, 2013 (Behind the GIF)"
+        ]
+      ],
+      [
+        "Screenings",
+        [
+          "Sadho Poetry Film Festival, New Delhi, 2013 (De Gebarentaaltolk en Ik)",
+          "The Other Film Festival (Here & There)",
+          "Young Art Night, Van Abbemuseum, Eindhoven, 2015 (Retrieve My Time)"
+        ]
+      ],
+      [
+        "Institutions and collaborations",
+        [
+          "Van Abbemuseum, Eindhoven",
+          "Kunstinstituut Melly, Rotterdam",
+          "Museum Boerhaave, Leiden",
+          "ART CITY Bologna",
+          "Comune di Bologna",
+          "Bologna Design Week",
+          "IDFA",
+          "Goethe-Institut",
+          "Dutch Embassy",
+          "Creative Europe",
+          "European Commission"
+        ]
+      ],
+      [
+        "Publications and venues",
+        [
+          "Mister Motley (essay, 2014)",
+          "Lonely Planet Bologna (L’Altro Spazio)",
+          "de Oude Kerk, Amsterdam (group exhibition OMG, 2012)",
+          "Brakke Grond, Amsterdam (Rietveld Uncut, 2010)"
+        ]
+      ]
+    ],
+    "texts": {
+      "intro": "Two short texts on accessibility, authorship and perception.",
+      "items": [
+        [
+          "Accessibility Is Not a Checklist",
+          "€24, order by e-mail"
+        ],
+        [
+          "Accessibility as Authorship",
+          "On request"
+        ]
+      ]
+    }
+  },
+  "intro": "I make images, stories, products and places.",
+  "registers": [
+    "art & moving image",
+    "design & digital",
+    "spaces & brands"
+  ]
+}
