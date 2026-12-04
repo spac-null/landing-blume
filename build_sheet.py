@@ -348,7 +348,7 @@ def page_about(c, groups, L):
         rows = "".join(f'<li><a href="mailto:{mail}?subject={e(title)}"{lang_attr("en", L.code)}>{e(title)}</a>'
                        f'<span>{e(note)}</span></li>' for title, note in t["items"])
         texts = chapter("texts", L.ui["texts"], f'<p>{e(t["intro"])}</p><ul class="texts">{rows}</ul>')
-    return (head(f"{L.ui['nav_about'].capitalize()} — Jascha Blume", up, a["bio"][0], "about/", L)
+    return (head(f"{L.ui['nav_about'].capitalize()} — Jascha Blume", up, a.get("description", a["bio"][0]), "about/", L)
             + f'<div class="sheet" data-delay="{DWELL}" data-autoprint>\n'
             + masthead(c, up, "about", "about/", L)
             + '<main class="work-page">\n'
@@ -467,7 +467,7 @@ def localise(c, nl):
     for k in ("motto_translation", "bio", "facts", "practice", "thinking", "vocabulary", "timeline", "recognition"):
         if k in na:
             a[k] = same_len(a[k], na[k], f"about.{k}") if isinstance(a[k], list) else na[k]
-    for k in ("texts", "quote_note"):
+    for k in ("texts", "quote_note", "description"):
         if k in na:
             a[k] = na[k]
     if "portrait" in na and a.get("portrait"):
