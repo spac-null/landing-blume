@@ -47,7 +47,7 @@
         ],
         [
           "Method",
-          "Facts first: each fact is stored with the exact source sentence behind it, and an essay may only use that list. Two separate AI readers check each draft. An invented name, quotation or number stops it from going online."
+          "Facts first: each fact is stored with the exact source sentence behind it, and an essay may only use that list. Two separate checks read each draft. An invented name, quotation or number stops it from going online."
         ],
         [
           "Review",
@@ -107,7 +107,7 @@
       "story": [
         "Compound words, taken literally. Handschuh means glove — but broken apart it means “hand shoe,” so we made a shoe for a hand. Steckdose means electrical socket — literally “plug can,” so we built one from found materials. Kroegtijger means a regular at the pub — literally “pub tiger.” Each word gets an illustration, an object, a shirt.",
         "The concept is the same question I keep asking: what happens in the gap between what a word says and what it means? In German the gap is unusually wide — the components are visible, the meaning has drifted. KNIKO lives in that drift. Available in Dutch, German, English, and Italian. Because of course.",
-        "Under KNIKO runs a small system, working title Tong. A model may suggest a word, but a model can be wrong. So a word is accepted only when Wiktionary confirms how it breaks apart and a named person approves it, with a written reason. German Fledermaus (bat) is ‘wing mouse’ only in the dictionary’s running text, not in its structured etymology, so Tong refuses it. The pictures are judged by eye, not by error codes: in the last test, 40 of 60 showed the literal meaning."
+        "Under KNIKO runs a small system, working title Tong. A word is accepted only when Wiktionary confirms how it breaks apart and a named person approves it, with a written reason. German Fledermaus (bat) is ‘wing mouse’ only in the dictionary’s running text, not in its structured etymology, so Tong refuses it. The pictures are judged by eye, not by error codes: in the last test, 40 of 60 showed the literal meaning."
       ],
       "drawings": [
         [
@@ -962,12 +962,12 @@
           "APIs and SQLite, bank sync and e-invoice import, and MCP"
         ],
         [
-          "AI assistant",
-          "Answers staff questions in plain language. It runs on a local model, so the financial data stays on the cooperative’s own server."
+          "Assistant",
+          "Answers staff questions in plain language. It runs on the cooperative’s own server, so the financial data never leaves it."
         ],
         [
           "Safeguards",
-          "Every action that would change data is first shown as a preview and waits for a person to confirm. Answers about money must come from a database query, never from the model’s memory."
+          "Every action that would change data is first shown as a preview and waits for a person to confirm. Answers about money must come from a database query, never from memory."
         ],
         [
           "Tested",
@@ -982,8 +982,8 @@
       ],
       "words": "Access rights, data minimisation, and human checkpoints are part of the architecture, not bolted on after.",
       "story": [
-        "Since 2025 I’ve been building the cooperative’s administration platform — bank transactions, payment cards, documents, government correspondence, and connected applications, pulled into one system via APIs and SQLite. Authorised staff can query it and move processes forward in plain language, through an AI assistant. Because it touches sensitive organisational and financial data, access rights, data minimisation, and human checkpoints are part of the architecture, not bolted on after. It builds on hands-on experimentation with automation and AI tooling going back to 2019.",
-        "Ask it how much was spent at Metro, the wholesaler, in 2025, and it has to look it up. Tell it ‘you are hallucinating’, and it looks it up again. Ask it to change something, and it first shows what it would do, then waits."
+        "Since 2025 I’ve been building the cooperative’s administration platform — bank transactions, payment cards, documents, government correspondence, and connected applications, pulled into one system via APIs and SQLite. Authorised staff can query it and move processes forward in plain language, through an assistant. Because it touches sensitive organisational and financial data, access rights, data minimisation, and human checkpoints are part of the architecture, not bolted on after. It builds on hands-on experimentation with automation going back to 2019.",
+        "Ask it how much was spent at Metro, the wholesaler, in 2025, and it has to look it up. Tell it it is wrong, and it looks it up again. Ask it to change something, and it first shows what it would do, then waits."
       ]
     },
     "cineportoboff": {
@@ -1230,7 +1230,7 @@
     "motto": "Signo ergo sum.",
     "motto_lang": "la",
     "bio": [
-      "I make images, stories, products and places. My practice moves between drawing, film, live visuals, design and cultural spaces. Since 2025 that includes systems built with AI: the administration platform of the cooperative I co-founded, the publication Crip Minds, and the word checker behind KNIKO."
+      "I make images, stories, products and places. My practice moves between drawing, film, live visuals, design and cultural spaces. Since 2025 that includes software: the administration platform of the cooperative I co-founded, the publication Crip Minds, and the word checker behind KNIKO."
     ],
     "facts": [
       [

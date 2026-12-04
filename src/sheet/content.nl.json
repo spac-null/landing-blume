@@ -402,12 +402,12 @@
           "API’s en SQLite, banksynchronisatie en import van e-facturen, en MCP"
         ],
         [
-          "AI-assistent",
-          "Beantwoordt vragen van medewerkers in gewone taal. Draait op een lokaal model, zodat de financiële gegevens op de eigen server van de coöperatie blijven."
+          "Assistent",
+          "Beantwoordt vragen van medewerkers in gewone taal. Draait op de eigen server van de coöperatie, zodat de financiële gegevens daar blijven."
         ],
         [
           "Waarborgen",
-          "Elke actie die gegevens zou wijzigen, verschijnt eerst als voorbeeld en wacht op bevestiging door een mens. Antwoorden over geld moeten uit een databasequery komen, nooit uit het geheugen van het model."
+          "Elke actie die gegevens zou wijzigen, verschijnt eerst als voorbeeld en wacht op bevestiging door een mens. Antwoorden over geld moeten uit een databasequery komen, nooit uit het geheugen."
         ],
         [
           "Getest",
@@ -415,8 +415,8 @@
         ]
       ],
       "story": [
-        "Sinds 2025 bouw ik het administratieplatform van de coöperatie — banktransacties, betaalkaarten, documenten, overheidscorrespondentie en gekoppelde applicaties, via API’s en SQLite samengebracht in één systeem. Bevoegde medewerkers kunnen het in gewone taal bevragen en processen verder brengen, via een AI-assistent. Omdat het gevoelige organisatorische en financiële gegevens raakt, zijn toegangsrechten, dataminimalisatie en menselijke controlepunten onderdeel van de architectuur, niet achteraf toegevoegd. Het bouwt voort op praktisch experimenteren met automatisering en AI-tools sinds 2019.",
-        "Vraag hoeveel er in 2025 bij Metro, de groothandel, is uitgegeven, en hij moet het opzoeken. Zeg ‘je hallucineert’, en hij zoekt het opnieuw op. Vraag hem iets te wijzigen, en hij laat eerst zien wat hij zou doen en wacht."
+        "Sinds 2025 bouw ik het administratieplatform van de coöperatie — banktransacties, betaalkaarten, documenten, overheidscorrespondentie en gekoppelde applicaties, via API’s en SQLite samengebracht in één systeem. Bevoegde medewerkers kunnen het in gewone taal bevragen en processen verder brengen, via een assistent. Omdat het gevoelige organisatorische en financiële gegevens raakt, zijn toegangsrechten, dataminimalisatie en menselijke controlepunten onderdeel van de architectuur, niet achteraf toegevoegd. Het bouwt voort op praktisch experimenteren met automatisering sinds 2019.",
+        "Vraag hoeveel er in 2025 bij Metro, de groothandel, is uitgegeven, en hij moet het opzoeken. Zeg dat het niet klopt, en hij zoekt het opnieuw op. Vraag hem iets te wijzigen, en hij laat eerst zien wat hij zou doen en wacht."
       ],
       "years": "2025–"
     },
@@ -430,7 +430,7 @@
         ],
         [
           "Werkwijze",
-          "Eerst de feiten: elk feit wordt bewaard met de precieze zin uit de bron die het onderbouwt, en een essay mag alleen uit die lijst putten. Twee aparte AI-lezers beoordelen elk concept. Een verzonnen naam, citaat of getal houdt het tegen."
+          "Eerst de feiten: elk feit wordt bewaard met de precieze zin uit de bron die het onderbouwt, en een essay mag alleen uit die lijst putten. Twee aparte controles lezen elk concept. Een verzonnen naam, citaat of getal houdt het tegen."
         ],
         [
           "Controle",
@@ -783,7 +783,7 @@
       "story": [
         "Samengestelde woorden, letterlijk genomen. Handschuh betekent handschoen — uit elkaar gehaald staat er ‘hand-schoen’, dus maakten we een schoen voor een hand. Steckdose betekent stopcontact — letterlijk ‘steek-doos’, dus bouwden we er een van gevonden materiaal. Kroegtijger is iemand die vaak in de kroeg zit — letterlijk een tijger in de kroeg. Elk woord krijgt een illustratie, een object, een shirt.",
         "Het concept is dezelfde vraag die ik steeds stel: wat gebeurt er in het gat tussen wat een woord zegt en wat het betekent? In het Duits is dat gat ongewoon groot — de onderdelen zijn zichtbaar, de betekenis is verschoven. KNIKO leeft in die verschuiving. Verkrijgbaar in het Nederlands, Duits, Engels en Italiaans. Natuurlijk.",
-        "Onder KNIKO draait een klein systeem, werktitel Tong. Een model mag een woord voorstellen, maar een model kan zich vergissen. Een woord wordt dus pas aangenomen als Wiktionary bevestigt hoe het uit elkaar valt en een persoon met naam het goedkeurt, met een geschreven reden. Het Duitse Fledermaus (vleermuis) is ‘vleugelmuis’ alleen in de lopende tekst van het woordenboek, niet in de gestructureerde etymologie, dus Tong weigert het. De beelden worden met het oog beoordeeld, niet aan foutcodes: in de laatste test lieten 40 van de 60 de letterlijke betekenis zien."
+        "Onder KNIKO draait een klein systeem, werktitel Tong. Een woord wordt pas aangenomen als Wiktionary bevestigt hoe het uit elkaar valt en een persoon met naam het goedkeurt, met een geschreven reden. Het Duitse Fledermaus (vleermuis) is ‘vleugelmuis’ alleen in de lopende tekst van het woordenboek, niet in de gestructureerde etymologie, dus Tong weigert het. De beelden worden met het oog beoordeeld, niet aan foutcodes: in de laatste test lieten 40 van de 60 de letterlijke betekenis zien."
       ],
       "drawings": [
         [
@@ -883,7 +883,7 @@
   "about": {
     "motto_translation": "Ik gebaar, dus ik besta.",
     "bio": [
-      "Ik maak beelden, verhalen, producten en plekken. Mijn praktijk beweegt tussen tekenen, film, live beeld, ontwerp en culturele ruimtes. Sinds 2025 horen daar ook systemen bij die ik met AI bouw: het administratieplatform van de coöperatie die ik medeoprichtte, de publicatie Crip Minds en de woordcontrole achter KNIKO."
+      "Ik maak beelden, verhalen, producten en plekken. Mijn praktijk beweegt tussen tekenen, film, live beeld, ontwerp en culturele ruimtes. Sinds 2025 hoort daar ook software bij: het administratieplatform van de coöperatie die ik medeoprichtte, de publicatie Crip Minds en de woordcontrole achter KNIKO."
     ],
     "facts": [
       [

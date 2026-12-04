@@ -104,7 +104,7 @@ def person_ld(c):
         "@context": "https://schema.org", "@type": "Person", "name": "Jascha Blume", "url": SITE,
         "image": SITE + "og-image.png", "email": "mailto:" + c["email"],
         "description": "Artist, filmmaker, designer and builder working across drawing, film, installation, "
-                       "cultural spaces and applied AI systems, between Amsterdam and Bologna.",
+                       "cultural spaces and software, between Amsterdam and Bologna.",
         "homeLocation": [{"@type": "Place", "name": "Amsterdam"}, {"@type": "Place", "name": "Bologna"}],
         "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Gerrit Rietveld Academie"},
                      {"@type": "CollegeOrUniversity", "name": "Gallaudet University"}],
